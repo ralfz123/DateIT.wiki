@@ -11,3 +11,10 @@ Een goede manier om nog meer jouw app/systeem te beveiligen is het hashen van pa
 
 ### ... - Nina
 
+
+
+
+*********
+Elke week Per persoon:
+-Wat ga je doen en wat heb je gedaan?
+- Wat heb je geleerd mbt tech, research, samenwerken, code?
