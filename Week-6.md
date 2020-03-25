@@ -9,7 +9,8 @@ Een goede manier om nog meer jouw app/systeem te beveiligen is het hashen van pa
 
 ### ... - Rodney
 
-### ... - Nina
+### Use Helmet to set HTTP headers - Nina
+Helmet is de juiste manier om je app/website te beschermen tegen enkele bekende webkwetsbaarheden door HTTP-headers op de goede manier in te stellen.
 
 
 
