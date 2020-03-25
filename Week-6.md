@@ -4,6 +4,7 @@ Een goede manier om nog meer jouw app/systeem te beveiligen is het hashen van pa
 
 ### Wat is hashing passwords?
 ### Waarom zou je het gebruiken?
+### Hoe ga je het implementeren?
 
 
 
