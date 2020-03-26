@@ -37,7 +37,8 @@ SHA-2?
 - Vincent Lab. (2019). Hashing passwords in Node.js [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=0vazJyRps3U. 
 
 
-### ... - Rodney
+### Authenticate users with passport.js - Rodney
+## Wat is passport js?
 
 ### Use Helmet to set HTTP headers - Nina
 
