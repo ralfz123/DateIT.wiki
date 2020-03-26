@@ -12,4 +12,4 @@ Ieder heeft zijn eigen talenten en kennis en zo vullen wij elkaar aan tijdens de
 
 ## Planning calls
 Hieronder staat de planning wanneer wij de calls gaan voeren.  
-<img src="https://github.com/ralfz123/prototype_datingapp/blob/master/docs/mappenstructuur.png?raw=true" width="800" />
+<img src="" width="800" />
