@@ -5,10 +5,10 @@ Deze week zijn we begonnen met het kiezen van een topic. Bovendien is er ook res
 - [Authenticate users with passport.js]()
 
 
-### Hash the passwords you store in the database - Ralf
+## Hash the passwords you store in the database - Ralf
 Een goede manier om nog meer jouw app/systeem te beveiligen is het hashen van passwords. Op deze manier wordt het voor inbrekers nog moeilijker om beveiligde informatie te achterhalen.
 
-#### Hashing passwords
+### Hashing passwords
 Hashing passwords is het vertalen van een password naar een 'gecodeerde' password die niet meer terug geconverteerd ('unhashed') kan worden naar het originele password. Hiermee bedoel ik dat passwords die door de gebruiker op de website zijn ingevuld, vervormd zijn in de database van het systeem zodat hackers bijvoorbeeld moeilijk de wachtwoorden van gebruikers kunnen achterhalen.
 
 > Hashing is de oplossing om wachtwoorden veilig op te slaan in de database.
@@ -42,15 +42,28 @@ SHA-2?
 - Vincent Lab. (2019). Hashing passwords in Node.js [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=0vazJyRps3U. 
 
 
-### Authenticate users with passport.js - Rodney
-#### Wat is passport js?
+## Authenticate users with passport.js - Rodney
+### Wat is passport js?
+Passport maakt het authenticeren van gebruikers gemakkelijk door 480 verschillende opties (strategy’s) aan te bieden. Zelfs de authenticatiemogelijkheden van Facebook zijn te gebruiken.
+Passport houdt zich niet aan vooringestelde routes of database schema’s, dus het is voor de developer volledig naar wens in te stellen. Passport biedt ook opties voor als het authenticeren niet gelukt is, zoals een error-handler bijvoorbeeld. 
 
-### Use Helmet to set HTTP headers - Nina
+### Waarom zou je het gebruiken?
+Gebruikers die wijzingen willen aanbrengen eerst te laten verifiëren door passportjs, zodat er geen ongewenste handelingen kunnen worden uitgevoerd.
 
-#### Wat is helmet?
+### Hoe ga ik het implementeren?
+Ik wil het toepassen door op een 'post'  van het inlogformulier de  betreffende gebruiker te controleren of ze wel Bestaan en of het juiste wachtwoord ingevuld is. De ‘strategy’ die ik wil gaan toepassen is waarschijnlijk de standaard authenticatie, maar dit kan later nog veranderen als dat nodig is.
+
+### Resources 
+- Passport js official. (z.d.). Geraadpleegd op 26 maart 2020, van http://www.passportjs.org/
+- Learn how to handle authentication with Node using Passport.js. Geraadpleegd op 26 maart 2020, van https://www.freecodecamp.org/news/learn-how-to-handle-authentication-with-node-using-passport-js-4a56ed18e81e/
+- Npm: passport. (2019, 9 december). Geraadpleegd op 26 maart 2020, van https://www.npmjs.com/package/passport
+
+## Use Helmet to set HTTP headers - Nina
+
+### Wat is helmet?
 Helmet is een verzameling van 12 kleine middleware-functies die HTTP-responsheaders instellen. HTTP-headers zorgen ervoor dat de client en de server aanvullende informatie doorgeven, zowel response als request. Door Helmet op de juiste manier om je app/website toe te passen, beschermt het tegen enkele bekende webkwetsbaarheden door HTTP-headers op de goede manier in te stellen.
 
-#### Waarom zou je het gebruiken?
+### Waarom zou je het gebruiken?
 Het is handig om te gebruiken om je webapplicaties te beveiligen en te vergrendelen. 
 Helmet bevat de volgende modules:
 
@@ -67,7 +80,7 @@ Helmet bevat de volgende modules:
 -	referrerPolicy, to hide the Referer header.
 -	xssFilter, adds some small XSS protections.
 
-#### Hoe ga je het implementeren?
+### Hoe ga je het implementeren?
 Je begint met: run npm install helmet –save
 
 Vervolgens schrijf je in de code:
@@ -91,7 +104,7 @@ app.use(helmet.frameguard())
 Het is het beste om helmet vroeg in de stack met middelware te gebruiken, zodat de headers goed zijn ingesteld. 
 
 
-#### Resources:
+### Resources:
 -	Helmet. (z.d.). Geraadpleegd op 25 maart 2020, van https://helmetjs.github.io/
 -	Npm: helmet. (2020, 24 maart). Geraadpleegd op 25 maart 2020, van https://www.npmjs.com/package/helmet
 -	Security Best Practices for Express in Production. (z.d.). Geraadpleegd op 25 maart 2020, van https://expressjs.com/en/advanced/best-practice-security.html#use-helmet
