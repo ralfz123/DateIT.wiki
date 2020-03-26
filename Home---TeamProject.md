@@ -2,9 +2,9 @@
 Een nieuwe start, een nieuw begin. Dit wordt een periode van samenwerken. Ook in deze onzekere periode met het Corona-virus uitbraak proberen wij toch hard aan de slag te gaan met dit team project. De communicatie-tools die wij zeer frequent gebruiken zijn Slack, Zoom en WhatsApp. Ook plannen wij iedere dag een of meer calls in over hoe het ervoor staat en of iemand problemen heeft.  
 
 # Ons product
-Ieder teamlid heeft zijn eigen bijdrage in het concept.  
-[Nina](https://github.com/NinaPajonk) zorgt voor het liken en matchen van verschillende gebruikers.
-[Rodney](https://github.com/RodneydeBoer) en [Ralf](https://github.com/ralfz123) zorgen voor het geavanceerd inloggen en registreren.
+Ieder teamlid heeft zijn eigen bijdrage in het concept.   
+[Nina](https://github.com/NinaPajonk) zorgt voor het liken en matchen van verschillende gebruikers.  
+[Rodney](https://github.com/RodneydeBoer) en [Ralf](https://github.com/ralfz123) zorgen voor het geavanceerd inloggen en registreren.  
 Samen zetten wij een goed beveiligd product neer, wat de gebruiker van onze doelgroep nodig zal hebben.
 
 # Samenwerking
