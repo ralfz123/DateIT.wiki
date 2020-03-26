@@ -1,7 +1,7 @@
 # Topics:
 Deze week zijn we begonnen met het kiezen van een topic. Bovendien is er ook research naar het topic gedaan. De topics die gekozen zijn, zijn:  
 - [Hash the passwords you store in the database](https://github.com/ralfz123/dating-app-feature/wiki/Topics#hash-the-passwords-you-store-in-the-database---ralf)
-- [Use Helmet to set HTTP headers](https://github.com/ralfz123/dating-app-feature/wiki/Topics#Use Helmet to set HTTP headers---Nina)
+- [Use Helmet to set HTTP headers](https://github.com/ralfz123/dating-app-feature/wiki/Topics#use-helmet-to-set-http-headers---nina)
 - [Authenticate users with passport.js]()
 
 
@@ -29,11 +29,11 @@ MD5 en SHA-1 zijn kwetsbaar, dus het is verstandig om SHA-2 te gebruiken.
 
 > So it **looks** like a random string, but it's not an random string. [Vincent Lab](https://www.youtube.com/watch?v=0vazJyRps3U)
 
-## Waarom wil ik dit implementeren en hoe?
-### Waarom?
+#### Waarom wil ik dit implementeren en hoe?
+##### Waarom?
 De reden dat ik dit wil implementeren is omdat ik het een zeer interessant onderwerp vind en tegelijkertijd ook zeer urgent. Op het moment dat je je aanmeldt bij een website en persoonlijke gegevens aan hun geeft, vertrouw jij de organisatie achter de website erop dat ze er netjes mee omgaan. Het gaat hier om een vertrouwelijk gevoel. Daarom vind ik het ook essentieel om dit onderwerp te implementeren in onze app, omdat het gewoon noodzakelijk is om wachtwoorden te 'beveiligen'.
 
-### Hoe?
+##### Hoe?
 SHA-2?
 
 
@@ -44,14 +44,14 @@ SHA-2?
 
 
 ### Authenticate users with passport.js - Rodney
-## Wat is passport js?
+#### Wat is passport js?
 
 ### Use Helmet to set HTTP headers - Nina
 
-## Wat is helmet?
+#### Wat is helmet?
 Helmet is een verzameling van 12 kleine middleware-functies die HTTP-responsheaders instellen. HTTP-headers zorgen ervoor dat de client en de server aanvullende informatie doorgeven, zowel response als request. Door Helmet op de juiste manier om je app/website toe te passen, beschermt het tegen enkele bekende webkwetsbaarheden door HTTP-headers op de goede manier in te stellen.
 
-## Waarom zou je het gebruiken?
+#### Waarom zou je het gebruiken?
 Het is handig om te gebruiken om je webapplicaties te beveiligen en te vergrendelen. 
 Helmet bevat de volgende modules:
 
@@ -68,7 +68,7 @@ Helmet bevat de volgende modules:
 -	referrerPolicy, to hide the Referer header.
 -	xssFilter, adds some small XSS protections.
 
-## Hoe ga je het implementeren?
+#### Hoe ga je het implementeren?
 Je begint met: run npm install helmet –save
 
 Vervolgens schrijf je in de code:
@@ -92,7 +92,7 @@ app.use(helmet.frameguard())
 Het is het beste om helmet vroeg in de stack met middelware te gebruiken, zodat de headers goed zijn ingesteld. 
 
 
-## Resources:
+#### Resources:
 -	Helmet. (z.d.). Geraadpleegd op 25 maart 2020, van https://helmetjs.github.io/
 -	Npm: helmet. (2020, 24 maart). Geraadpleegd op 25 maart 2020, van https://www.npmjs.com/package/helmet
 -	Security Best Practices for Express in Production. (z.d.). Geraadpleegd op 25 maart 2020, van https://expressjs.com/en/advanced/best-practice-security.html#use-helmet
