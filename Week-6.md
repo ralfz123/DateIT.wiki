@@ -63,14 +63,32 @@ Helmet bevat de volgende modules:
 
 ## Hoe ga je het implementeren?
 Je begint met: run npm install helmet –save
+
 Vervolgens schrijf je in de code:
+
 Const express = require (‘express’)
+
 Const helmet = require (‘helmet’)
+
 Const app = express()
+
 App.use(helmet())
+
+Je kunt helmet ook afzonderlijk gebruiken:
+
+app.use(helmet.xssFilter())
+
+app.use(helmet.frameguard())
+
 
 Het is het beste om helmet vroeg in de stack met middelware te gebruiken, zodat de headers goed zijn ingesteld. 
 
+
+## sources:
+-	Helmet. (z.d.). Geraadpleegd op 25 maart 2020, van https://helmetjs.github.io/
+-	Npm: helmet. (2020, 24 maart). Geraadpleegd op 25 maart 2020, van https://www.npmjs.com/package/helmet
+-	Security Best Practices for Express in Production. (z.d.). Geraadpleegd op 25 maart 2020, van https://expressjs.com/en/advanced/best-practice-security.html#use-helmet
+-	Smith, S. (2014, 21 september). Protect Your Node App’s Noggin With Helmet - Scott Smith. Geraadpleegd op 25 maart 2020, van http://scottksmith.com/blog/2014/09/21/protect-your-node-apps-noggin-with-helmet/
 
 
 
