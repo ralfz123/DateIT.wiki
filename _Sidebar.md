@@ -4,9 +4,15 @@
 - [Topics]
 - [Research]
 - [Code mergen] 
+
 ### Week 7 - 
+- [Calls]
+
 ### Week 8 - Beoordeling
+- [Calls]
+
 ### Week 9 - HER
+- [Calls]
 
 
 
