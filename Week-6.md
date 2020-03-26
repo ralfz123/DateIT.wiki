@@ -39,8 +39,27 @@ SHA-2?
 
 ### ... - Rodney
 
-### Use Helmet to set HTTP headers - Nina
-Helmet is de juiste manier om je app/website te beschermen tegen enkele bekende webkwetsbaarheden door HTTP-headers op de goede manier in te stellen.
+### Use Helmet to set HTTP headers 
+## Wat is helmet?
+Helmet is een verzameling van 12 kleine middleware-functies die HTTP-responsheaders instellen. HTTP-headers zorgen ervoor dat de client en de server aanvullende informatie doorgeven, zowel response als request. Door Helmet op de juiste manier om je app/website toe te passen, beschermt het tegen enkele bekende webkwetsbaarheden door HTTP-headers op de goede manier in te stellen.
+
+## Waarom zou je het gebruiken?
+Het is handig om te gebruiken om je webapplicaties te beveiligen en te vergrendelen. 
+Helmet bevat de volgende modules:
+
+-	contentSecurityPolicy, for setting Content Security Policy
+-	dnsPrefetchControl, controls browser DNS prefetching
+-	expectCt, for handling Certificate Transparency
+-	featurePolicy, to limit your site’s features
+-	frameguard, to prevent clickjacking
+-	hidePoweredBy, to remove the X-Powered-By header.
+-	hsts, fot HTTP Strict Transport Security
+-	ieNoOpen, set X-Download-Option for IE8+
+-	noSniff, to keep clients from sniffing the MIME type.
+-	permittedCrossDomainPolicies, for handling Adobe products’ crossdomain requests.
+-	referrerPolicy, to hide the Referer header.
+-	xssFilter, adds some small XSS protections.
+
 
 
 
