@@ -1,2 +1,11 @@
 # Intro  
-Een nieuwe start, een nieuw begin. Dit wordt een periode van samenwerken. Ook in deze onzekere periode met het virus uitbraak proberen wij toch hard aan de slag te gaan met dit team project. De communicatie-tools die wij zeer frequent gebruiken zijn Slack, Zoom en WhatsApp. Ook plannen wij iedere dag een of meer calls in over hoe het ervoor staat en of iemand problemen heeft. Verder
+Een nieuwe start, een nieuw begin. Dit wordt een periode van samenwerken. Ook in deze onzekere periode met het Corona-virus uitbraak proberen wij toch hard aan de slag te gaan met dit team project. De communicatie-tools die wij zeer frequent gebruiken zijn Slack, Zoom en WhatsApp. Ook plannen wij iedere dag een of meer calls in over hoe het ervoor staat en of iemand problemen heeft.  
+
+# Ons product
+Ieder teamlid heeft zijn eigen bijdrage in het concept.  
+[Nina](https://github.com/NinaPajonk) zorgt voor het liken en matchen van verschillende gebruikers.
+[Rodney](https://github.com/RodneydeBoer) en [Ralf](https://github.com/ralfz123) zorgen voor het geavanceerd inloggen en registreren.
+Samen zetten wij een goed beveiligd product neer, wat de gebruiker van onze doelgroep nodig zal hebben.
+
+# Samenwerking
+Ieder heeft zijn eigen talenten en kennis en zo vullen wij elkaar aan tijdens deze periode. Zoals eerder werd gezegd doen wij elke dag een of meer calls via [Zoom](https://zoom.us/). Daarin bespreken we de voortgang en of er iemand vastloopt. We zijn bereid elkaar te helpen, dus dan doen we dat via de call. Ook zetten we doelen voor die dag over wanneer iets af moet zijn.
