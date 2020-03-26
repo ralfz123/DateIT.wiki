@@ -6,26 +6,26 @@ Dit was de eerste call van het team. Kennismaking zat er niet echt bij, omdat we
 Ralf heeft Rodney zijn repository ge-forked en Rodney en Nina toegevoegd als contributors.
 
 ## 26 maart 11:00
-## Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 We hebben vandaag nog een keer de opdracht besproken en een recap gehouden van de vorige call. Vandaag wordt de feature van Nina gemerged met de feature van Rodney
 
 ## 26 maart 11:00
-## Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
 ## 26 maart 11:00
-## Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
 ## 26 maart 11:00
-## Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
 # Week 7
 ## 26 maart 11:00
-## Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
 # Week 8
 ## 26 maart 11:00
-## Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
 # Week 9
 ## 26 maart 11:00
-## Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
