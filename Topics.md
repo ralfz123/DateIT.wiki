@@ -1,1 +1,107 @@
-Topicsssss
+# Topics:
+Deze week zijn we begonnen met het kiezen van een topic. Bovendien is er ook research naar het topic gedaan. De topics die gekozen zijn, zijn:  
+- [Hash the passwords you store in the database]()
+- [Use Helmet to set HTTP headers]()
+- [Authenticate users with passport.js]()
+
+
+### Hash the passwords you store in the database - Ralf
+Een goede manier om nog meer jouw app/systeem te beveiligen is het hashen van passwords. Op deze manier wordt het voor inbrekers nog moeilijker om beveiligde informatie te achterhalen.
+
+## Hashing passwords
+Hashing passwords is het vertalen van een password naar een 'gecodeerde' password die niet meer terug geconverteerd ('unhashed') kan worden naar het originele password. Hiermee bedoel ik dat passwords die door de gebruiker op de website zijn ingevuld, vervormd zijn in de database van het systeem zodat hackers bijvoorbeeld moeilijk de wachtwoorden van gebruikers kunnen achterhalen.
+
+> Hashing is de oplossing om wachtwoorden veilig op te slaan in de database.
+
+Maar laat ik aan het begin beginnen. Stel, je bent een nieuwe gebruiker op een website en je wordt geacht een account aan te maken. Je maakt een account aan en vult hier persoonlijke gegevens in. Ook wel; **gevoelige informatie**. Wachtwoorden behoren tot deze gevoelige informatie. Je wilt niet dat deze informatie zomaar op het web terecht komt, daarom wil je dat deze informatie in een beschermde en beveiligde omgeving bewaard wordt. Dit is om te voorkomen dat hackers/inbrekers jouw persoonlijke informatie en dus wachtwoord kunnen achterhalen.
+
+Hieronder zie je een overzichtelijke weergave wat zo'n Hashing Algoritme doet:  
+<img src="https://cdn.auth0.com/blog/hashing-one-way-road-to-security/hash-flow.png" width="400" />
+
+Maar...hoe doe je dit? Nou door het principe [Hashing passwords](https://github.com/ralfz123/dating-app-feature/wiki/Week-6#wat-is-hashing-passwords) toe te passen. Dat gaat als volgt in zijn werk. De gebruiker voert client-side zijn wachtwoord op de website in en slaat zijn gegevens op. De server ontvangt dit wachtwoord server-side (plain text) en haalt dit wachtwoord door de _Hash function_ heen. De Hash function zorgt ervoor dat het wachtwoord vervormd wordt tot data dat eigenlijk niet te achterhalen valt voor anderen. Dit vervormde (hashed) wachtwoord wordt opgeslagen in het account van de user in de database.
+
+Soorten hashing algoritmes zijn:
+- MD5  
+- SHA-1  
+- SHA-2  
+
+MD5 en SHA-1 zijn kwetsbaar, dus het is verstandig om SHA-2 te gebruiken.
+
+> So it **looks** like a random string, but it's not an random string. [Vincent Lab](https://www.youtube.com/watch?v=0vazJyRps3U)
+
+## Waarom wil ik dit implementeren en hoe?
+### Waarom?
+De reden dat ik dit wil implementeren is omdat ik het een zeer interessant onderwerp vind en tegelijkertijd ook zeer urgent. Op het moment dat je je aanmeldt bij een website en persoonlijke gegevens aan hun geeft, vertrouw jij de organisatie achter de website erop dat ze er netjes mee omgaan. Het gaat hier om een vertrouwelijk gevoel. Daarom vind ik het ook essentieel om dit onderwerp te implementeren in onze app, omdat het gewoon noodzakelijk is om wachtwoorden te 'beveiligen'.
+
+### Hoe?
+SHA-2?
+
+
+### Resources  
+- Hashing Passwords: One-Way Road to Security. (2019, 30 september). Geraadpleegd van https://auth0.com/blog/hashing-passwords-one-way-road-to-security/
+
+- Vincent Lab. (2019). Hashing passwords in Node.js [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=0vazJyRps3U. 
+
+
+### Authenticate users with passport.js - Rodney
+## Wat is passport js?
+
+### Use Helmet to set HTTP headers - Nina
+
+## Wat is helmet?
+Helmet is een verzameling van 12 kleine middleware-functies die HTTP-responsheaders instellen. HTTP-headers zorgen ervoor dat de client en de server aanvullende informatie doorgeven, zowel response als request. Door Helmet op de juiste manier om je app/website toe te passen, beschermt het tegen enkele bekende webkwetsbaarheden door HTTP-headers op de goede manier in te stellen.
+
+## Waarom zou je het gebruiken?
+Het is handig om te gebruiken om je webapplicaties te beveiligen en te vergrendelen. 
+Helmet bevat de volgende modules:
+
+-	contentSecurityPolicy, for setting Content Security Policy
+-	dnsPrefetchControl, controls browser DNS prefetching
+-	expectCt, for handling Certificate Transparency
+-	featurePolicy, to limit your site’s features
+-	frameguard, to prevent clickjacking
+-	hidePoweredBy, to remove the X-Powered-By header.
+-	hsts, fot HTTP Strict Transport Security
+-	ieNoOpen, set X-Download-Option for IE8+
+-	noSniff, to keep clients from sniffing the MIME type.
+-	permittedCrossDomainPolicies, for handling Adobe products’ crossdomain requests.
+-	referrerPolicy, to hide the Referer header.
+-	xssFilter, adds some small XSS protections.
+
+## Hoe ga je het implementeren?
+Je begint met: run npm install helmet –save
+
+Vervolgens schrijf je in de code:
+
+Const express = require (‘express’)
+
+Const helmet = require (‘helmet’)
+
+Const app = express()
+
+App.use(helmet())
+
+
+Je kunt helmet ook afzonderlijk gebruiken:
+
+app.use(helmet.xssFilter())
+
+app.use(helmet.frameguard())
+
+
+Het is het beste om helmet vroeg in de stack met middelware te gebruiken, zodat de headers goed zijn ingesteld. 
+
+
+## Resources:
+-	Helmet. (z.d.). Geraadpleegd op 25 maart 2020, van https://helmetjs.github.io/
+-	Npm: helmet. (2020, 24 maart). Geraadpleegd op 25 maart 2020, van https://www.npmjs.com/package/helmet
+-	Security Best Practices for Express in Production. (z.d.). Geraadpleegd op 25 maart 2020, van https://expressjs.com/en/advanced/best-practice-security.html#use-helmet
+-	Smith, S. (2014, 21 september). Protect Your Node App’s Noggin With Helmet - Scott Smith. Geraadpleegd op 25 maart 2020, van http://scottksmith.com/blog/2014/09/21/protect-your-node-apps-noggin-with-helmet/
+
+
+
+*********
+Elke week Per persoon:  
+- Wat ga je doen en wat heb je gedaan?
+- Wat heb je geleerd mbt tech, research, samenwerken, code?
+*********
