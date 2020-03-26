@@ -39,7 +39,8 @@ SHA-2?
 
 ### ... - Rodney
 
-### Use Helmet to set HTTP headers 
+### Use Helmet to set HTTP headers - Nina
+
 ## Wat is helmet?
 Helmet is een verzameling van 12 kleine middleware-functies die HTTP-responsheaders instellen. HTTP-headers zorgen ervoor dat de client en de server aanvullende informatie doorgeven, zowel response als request. Door Helmet op de juiste manier om je app/website toe te passen, beschermt het tegen enkele bekende webkwetsbaarheden door HTTP-headers op de goede manier in te stellen.
 
@@ -60,6 +61,15 @@ Helmet bevat de volgende modules:
 -	referrerPolicy, to hide the Referer header.
 -	xssFilter, adds some small XSS protections.
 
+## Hoe ga je het implementeren?
+Je begint met: run npm install helmet –save
+Vervolgens schrijf je in de code:
+Const express = require (‘express’)
+Const helmet = require (‘helmet’)
+Const app = express()
+App.use(helmet())
+
+Het is het beste om helmet vroeg in de stack met middelware te gebruiken, zodat de headers goed zijn ingesteld. 
 
 
 
