@@ -9,6 +9,9 @@ Hashing passwords is het vertalen van een password naar een 'gecodeerde' passwor
 
 Maar laat ik aan het begin beginnen. Stel, je bent een nieuwe gebruiker op een website en je wordt geacht een account aan te maken. Je maakt een account aan en vult hier persoonlijke gegevens in. Ook wel; **gevoelige informatie**. Wachtwoorden behoren tot deze gevoelige informatie. Je wilt niet dat deze informatie zomaar op het web terecht komt, daarom wil je dat deze informatie in een beschermde en beveiligde omgeving bewaard wordt. Dit is om te voorkomen dat hackers/inbrekers jouw persoonlijke informatie en dus wachtwoord kunnen achterhalen.
 
+Hieronder zie je een overzichtelijke weergave wat zo'n Hashing Algoritme doet:  
+<img src="https://cdn.auth0.com/blog/hashing-one-way-road-to-security/hash-flow.png" width="400" />
+
 Maar...hoe doe je dit? Nou door het principe [Hashing passwords](https://github.com/ralfz123/dating-app-feature/wiki/Week-6#wat-is-hashing-passwords) toe te passen. Dat gaat als volgt in zijn werk. De gebruiker voert client-side zijn wachtwoord op de website in en slaat zijn gegevens op. De server ontvangt dit wachtwoord server-side (plain text) en haalt dit wachtwoord door de _Hash function_ heen. De Hash function zorgt ervoor dat het wachtwoord vervormd wordt tot data dat eigenlijk niet te achterhalen valt voor anderen. Dit vervormde (hashed) wachtwoord wordt opgeslagen in het account van de user in de database.
 
 Soorten hashing algoritmes zijn:
@@ -28,14 +31,10 @@ De reden dat ik dit wil implementeren is omdat ik het een zeer interessant onder
 SHA-2?
 
 
-Hieronder zie je een overzichtelijke weergave wat zo'n Hashing Algoritme doet:  
-<img src="https://cdn.auth0.com/blog/hashing-one-way-road-to-security/hash-flow.png" width="800" />
+### Resources  
+- Hashing Passwords: One-Way Road to Security. (2019, 30 september). Geraadpleegd van https://auth0.com/blog/hashing-passwords-one-way-road-to-security/
 
-
-APA!!!
-- https://auth0.com/blog/hashing-passwords-one-way-road-to-security/
-- https://www.youtube.com/watch?v=0vazJyRps3U
-
+- Vincent Lab. (2019). Hashing passwords in Node.js [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=0vazJyRps3U. 
 
 
 ### ... - Rodney
