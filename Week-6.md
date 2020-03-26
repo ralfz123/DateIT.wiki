@@ -2,9 +2,40 @@
 ### Hash the passwords you store in the database - Ralf
 Een goede manier om nog meer jouw app/systeem te beveiligen is het hashen van passwords. Op deze manier wordt het voor inbrekers nog moeilijker om beveiligde informatie te achterhalen.
 
-### Wat is hashing passwords?
-### Waarom zou je het gebruiken?
-### Hoe ga je het implementeren?
+**
+## Hashing passwords
+Hashing passwords is het vertalen van een password naar een 'gecodeerde' password die niet meer terug geconverteerd ('unhashed') kan worden naar het originele password. Hiermee bedoel ik dat passwords die door de gebruiker op de website zijn ingevuld, vervormd zijn in de database van het systeem zodat hackers bijvoorbeeld moeilijk de wachtwoorden van gebruikers kunnen achterhalen.
+
+> Hashing is de oplossing om wachtwoorden veilig op te slaan in de database.
+
+Maar laat ik aan het begin beginnen. Stel, je bent een nieuwe gebruiker op een website en je wordt geacht een account aan te maken. Je maakt een account aan en vult hier persoonlijke gegevens in. Ook wel; **gevoelige informatie**. Wachtwoorden behoren tot deze gevoelige informatie. Je wilt niet dat deze informatie zomaar op het web terecht komt, daarom wil je dat deze informatie in een beschermde en beveiligde omgeving bewaard wordt. Dit is om te voorkomen dat hackers/inbrekers jouw persoonlijke informatie en dus wachtwoord kunnen achterhalen.
+
+Maar...hoe doe je dit? Nou door het principe [Hashing passwords](https://github.com/ralfz123/dating-app-feature/wiki/Week-6#wat-is-hashing-passwords) toe te passen. Dat gaat als volgt in zijn werk. De gebruiker voert client-side zijn wachtwoord op de website in en slaat zijn gegevens op. De server ontvangt dit wachtwoord server-side (plain text) en haalt dit wachtwoord door de _Hash function_ heen. De Hash function zorgt ervoor dat het wachtwoord vervormd wordt tot data dat eigenlijk niet te achterhalen valt voor anderen. Dit vervormde (hashed) wachtwoord wordt opgeslagen in het account van de user in de database.
+
+Soorten hashing algoritmes zijn:
+- MD5  
+- SHA-1  
+- SHA-2  
+
+MD5 en SHA-1 zijn kwetsbaar, dus het is verstandig om SHA-2 te gebruiken.
+
+> So it **looks** like a random string, but it's not an random string. [Vincent Lab](https://www.youtube.com/watch?v=0vazJyRps3U)
+
+## Waarom wil ik dit implementeren en hoe?
+### Waarom?
+De reden dat ik dit wil implementeren is omdat ik het een zeer interessant onderwerp vind en tegelijkertijd ook zeer urgent. Op het moment dat je je aanmeldt bij een website en persoonlijke gegevens aan hun geeft, vertrouw jij de organisatie achter de website erop dat ze er netjes mee omgaan. Het gaat hier om een vertrouwelijk gevoel. Daarom vind ik het ook essentieel om dit onderwerp te implementeren in onze app, omdat het gewoon noodzakelijk is om wachtwoorden te 'beveiligen'.
+
+### Hoe?
+SHA-2?
+
+
+Hieronder zie je een overzichtelijke weergave wat zo'n Hashing Algoritme doet:  
+<img src="https://cdn.auth0.com/blog/hashing-one-way-road-to-security/hash-flow.png" width="800" />
+
+
+APA!!!
+- https://auth0.com/blog/hashing-passwords-one-way-road-to-security/
+- https://www.youtube.com/watch?v=0vazJyRps3U
 
 
 
