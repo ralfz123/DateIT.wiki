@@ -2,7 +2,6 @@
 ### Hash the passwords you store in the database - Ralf
 Een goede manier om nog meer jouw app/systeem te beveiligen is het hashen van passwords. Op deze manier wordt het voor inbrekers nog moeilijker om beveiligde informatie te achterhalen.
 
-**
 ## Hashing passwords
 Hashing passwords is het vertalen van een password naar een 'gecodeerde' password die niet meer terug geconverteerd ('unhashed') kan worden naar het originele password. Hiermee bedoel ik dat passwords die door de gebruiker op de website zijn ingevuld, vervormd zijn in de database van het systeem zodat hackers bijvoorbeeld moeilijk de wachtwoorden van gebruikers kunnen achterhalen.
 
