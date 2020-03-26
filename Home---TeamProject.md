@@ -8,4 +8,8 @@ Ieder teamlid heeft zijn eigen bijdrage in het concept.
 Samen zetten wij een goed beveiligd product neer, wat de gebruiker van onze doelgroep nodig zal hebben.
 
 # Samenwerking
-Ieder heeft zijn eigen talenten en kennis en zo vullen wij elkaar aan tijdens deze periode. Zoals eerder werd gezegd doen wij elke dag een of meer calls via [Zoom](https://zoom.us/). Daarin bespreken we de voortgang en of er iemand vastloopt. We zijn bereid elkaar te helpen, dus dan doen we dat via de call. Ook zetten we doelen voor die dag over wanneer iets af moet zijn.
+Ieder heeft zijn eigen talenten en kennis en zo vullen wij elkaar aan tijdens deze periode. Zoals eerder werd gezegd doen wij elke dag een of meer calls via [Zoom](https://zoom.us/). Daarin bespreken we de voortgang en of er iemand vastloopt. We zijn bereid elkaar te helpen, dus dan doen we dat via de call. Ook zetten we doelen voor die dag van wanneer iets af moet zijn.
+
+## Planning calls
+Hieronder staat de planning wanneer wij de calls gaan voeren.  
+<img src="https://github.com/ralfz123/prototype_datingapp/blob/master/docs/mappenstructuur.png?raw=true" width="800" />
