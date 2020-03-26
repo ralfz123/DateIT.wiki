@@ -1,6 +1,12 @@
-### Intro
+### Week 6 - Intro
 [Intro](https://github.com/ralfz123/dating-app-feature/wiki/Week-6)
-### Calls
-### Topics
-### Research
-### Code mergen
+[Calls]()
+[Topics]()
+[Research]()
+[Code mergen]()
+### Week 7 - 
+### Week 8 - Beoordeling
+### Week 9 - HER
+
+
+
