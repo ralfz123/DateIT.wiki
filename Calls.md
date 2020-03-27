@@ -9,23 +9,38 @@ Ralf heeft Rodney zijn repository ge-forked en Rodney en Nina toegevoegd als con
 ### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 We hebben vandaag nog een keer de opdracht besproken en een recap gehouden van de vorige call. Vandaag wordt de feature van Nina gemerged met de feature van Rodney.
 
-## 26 maart 11:00
+## 28 maart 12:00
 ### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
-## 26 maart 11:00
-### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
-
-## 26 maart 11:00
-### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
 # Week 7
-## 26 maart 11:00
+## 30 maart 11:00
 ### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+
+## 31 maart 12:00
+### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+
+## 1 april 12:00
+### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+
+## 2 april 11:00
+### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+
+## 3 april 11:00
+### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+
 
 # Week 8
-## 26 maart 11:00
+## 6 april 11:00
 ### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
-# Week 9
+## 7 april 11:00
+### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+
+## 8 april 13:00
+### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+
+
+# Week 9 - Her
 ## 26 maart 11:00
 ### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
