@@ -8,6 +8,8 @@
 
 ### Week 7 - 
 - [Calls](https://github.com/ralfz123/dating-app-feature/wiki/Calls#week-7)
+- [MVP]
+- [Code style]
 
 ### Week 8 - Beoordeling
 - [Calls](https://github.com/ralfz123/dating-app-feature/wiki/Calls#week-8)
