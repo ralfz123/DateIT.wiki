@@ -24,3 +24,10 @@ Deze requirement list is opgesteld vanuit de MoSCoW methode.
 
 ##### Won't have (this time)
 6. De gebruiker wil 
+
+
+## Wireflow 
+<-- Nina -->
+
+## Sitemap
+<-- Nina -->
