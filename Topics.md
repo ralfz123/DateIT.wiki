@@ -114,7 +114,7 @@ Het is het beste om helmet vroeg in de stack met middelware te gebruiken, zodat 
 
 
 ## Week 7
-Implementeren van topics
+### Implementeren van topics
 
 ## Week 8 - Beoordeling
 
