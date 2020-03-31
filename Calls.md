@@ -10,6 +10,7 @@ Ralf heeft Rodney zijn repository ge-forked en Rodney en Nina toegevoegd als con
 We hebben vandaag nog een keer de opdracht besproken en een recap gehouden van de vorige call. Vandaag wordt de feature van Nina gemerged met de feature van Rodney.
 
 ___
+# Week 7
 ## 30 maart 14:00
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 Vandaag hadden we een team call met Danny om 15:10. We vonden het handig om als team daarvoor nog even samen te komen. We hebben gekeken naar de Wireframes van Nina. Er moeten nog pijlen worden toegevoegd en het chat scherm kan weg gehaald worden. Omdat we alleen de features: inloggen/registreren en liken/matchen hebben. 
