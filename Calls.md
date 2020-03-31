@@ -20,13 +20,12 @@ In de call met Danny hebben we besproken hoe het nu gaat als team en welke topic
 
 ## 31 maart 12:00
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
-We gaan nu echt beginnen aan het project. We hebben de taken verdeeld en de probleempunten besproken. De problemen waren het mergen van de verschillende branches en het oplossen van database problemen. We gaan ook gelijk een start maken met onze topics. Nina heeft haar topic vanaf nu veranderd naar het Deployen van het eindresultaat, omdat dit beter zou passen in de situatie. 
+We gaan nu echt beginnen aan het project. We hebben de taken verdeeld en de probleempunten besproken. De problemen waren het mergen van de verschillende branches en het oplossen van database problemen. We gaan ook gelijk een start maken met onze topics. Nina heeft haar topic vanaf nu veranderd naar het deployen van het eindresultaat, omdat dit beter zou passen in de situatie. Rodney heeft zijn topic ook veranderd naar handling exceptions, omdat alle passport-tutorials werken met mongoose en dan alles omgegooid moet worden.
 
 Wie gaat wat doen?
 - Ralf gaat client-side javascript toepassen om het registratieformulier op te splitsen in 2 stappen
 - We gaan samen kijken naar het uploaden van afbeeldingen naar de database (lukte bij individuele opdracht niet)
 - Nina gaat kijken naar het matchen en de profielpagina's + koppeling met een database (staat nu lokaal)
-- Rodney gaat beginnen met passportJS om de gebruikers te controleren bij het inloggen 
 - Rodney zal een kijkje nemen naar het afhandelen van errors aan de client-side, omdat nu alleen nog de errors in de server console staan.
 
 
