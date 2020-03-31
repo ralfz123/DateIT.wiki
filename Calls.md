@@ -29,27 +29,27 @@ Wie gaat wat doen?
 - Rodney zal een kijkje nemen naar het afhandelen van errors aan de client-side, omdat nu alleen nog de errors in de server console staan.
 
 
-## 1 april 12:00
+## 1 april 12:00 - Ralf
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
-## 2 april 11:00
+## 2 april 11:00 - Nina
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
-## 3 april 11:00
+## 3 april 11:00 - Rodney
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?  
 
 ___
 # Week 8
-## 6 april 11:00
+## 6 april 11:00 - Ralf
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
-## 7 april 11:00
+## 7 april 11:00 - Nina
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
-## 8 april 13:00
+## 8 april 13:00 - Rodney
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
 ___
-# Week 9 - Her
+# Week 9 - Her - Ralf
 ## 26 maart 11:00
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
