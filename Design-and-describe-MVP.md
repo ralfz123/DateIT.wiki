@@ -13,24 +13,22 @@ Deze requirement list is opgesteld vanuit de MoSCoW methode.
 
 ##### Must have
 1. De gebruiker wil kunnen inloggen.
-2. De gebruiker wil 
-De gebruiker wil een account kunnen maken, zodat hij zichzelf openbaar kan maken voor andere.
-De gebruiker wil zijn profielgegevens kunnen wijzigen.
-De gebruiker wil andere gebruikers kunnen liken, zodat er een match kan ontstaan.
-De gebruiker wil zien of gebruikers terug liken.
-De gebruiker wil ook liken op basis van alleen een foto.
+2. De gebruiker wil een account kunnen maken, zodat hij zichzelf openbaar kan maken voor andere.
+3. De gebruiker wil zijn profielgegevens kunnen wijzigen.
+4. De gebruiker wil andere gebruikers kunnen liken, zodat er een match kan ontstaan.
+5. De gebruiker wil zien of gebruikers terug liken.
+6. De gebruiker wil ook liken op basis van alleen een foto.
 
 ##### Should have
-3. De gebruiker wil zijn account kunnen verwijderen.
-4. De gebruiker wil uit kunnen loggen
-De gebruiker wil gelikete personen weer unliken.
+7. De gebruiker wil zijn account kunnen verwijderen.
+8. De gebruiker wil uit kunnen loggen
+9. De gebruiker wil gelikete personen weer unliken.
 
 ##### Could have
-5. De gebruiker wil dat gebruikers die in de buurt zijn, als eerste getoond worden.
-
+10. De gebruiker wil dat gebruikers die in de buurt zijn, als eerste getoond worden.
 
 ##### Won't have (this time)
-6. De gebruiker wil filteren op interesses, gender, afstand, leeftijd etc.
+11. De gebruiker wil filteren op interesses, gender, afstand, leeftijd etc.
 
 
 
