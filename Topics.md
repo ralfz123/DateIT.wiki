@@ -35,7 +35,7 @@ De reden dat ik dit wil implementeren is omdat ik het een zeer interessant onder
 
 ### Hoe wil ik dit implementeren?
 SHA-2?
-
+Ik ga eerst de package ```bcrypt``` installeren van NPM. Hiermee kun je de hash van elk veld genereren. Dan zal ik deze library toepassen op elke ```input type="password"``` zodat ze allemaal gehashed worden in combinatie met salt.
 
 ### Resources  
 - Hashing Passwords: One-Way Road to Security. (2019, 30 september). Geraadpleegd van https://auth0.com/blog/hashing-passwords-one-way-road-to-security/
