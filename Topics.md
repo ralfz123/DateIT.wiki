@@ -3,7 +3,7 @@
 Deze week zijn we begonnen met het kiezen van een topic. Bovendien is er ook research naar het topic gedaan. De topics die gekozen zijn, zijn:  
 - [Hash the passwords you store in the database](https://github.com/ralfz123/dating-app-feature/wiki/Topics#hash-the-passwords-you-store-in-the-database---ralf)
 - [Use Helmet to set HTTP headers](https://github.com/ralfz123/dating-app-feature/wiki/Topics#use-helmet-to-set-http-headers---nina)
-- [Authenticate users with passport.js]()
+- [Authenticate users with passport.js](https://github.com/ralfz123/dating-app-feature/wiki/Topics#authenticate-users-with-passportjs---rodney)
 
 
 ## Hash the passwords you store in the database - Ralf
