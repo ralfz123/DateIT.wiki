@@ -1,5 +1,4 @@
 ## Jobstories
-**Wanneer ik , wil ik , zodat ik**
 
 1. Wanneer ik op zoek ben naar een serieuze relatie met iemand, wil ik een account hebben, zodat ik kan zien welke gebruikers er allemaal zijn.  
   
