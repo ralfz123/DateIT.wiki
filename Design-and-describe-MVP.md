@@ -7,7 +7,7 @@
 
 3. Waneer ik een account heb, wil ik mijn persoonsgegevens aanpassen, zodat ik dan recente content heb.  
 
-4. Wanneer ik een account heb, wil ik de mogelijkheid hebben om het account te verwijderen, zodat ik geen gebruik meer hoef te maken van de app
+4. Wanneer ik een account heb, wil ik de mogelijkheid hebben om het account te verwijderen, zodat ik geen gebruik meer hoef te maken van de app.
 
 
 ## Requirements list
