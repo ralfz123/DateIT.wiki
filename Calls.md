@@ -28,16 +28,20 @@ Wie gaat wat doen?
 - Nina gaat kijken naar het matchen en de profielpagina's + koppeling met een database (staat nu lokaal)
 - Rodney zal een kijkje nemen naar het afhandelen van errors aan de client-side, omdat nu alleen nog de errors in de server console staan.
 
-
-## 1 april 12:00 - Ralf
-#### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
-
-## 2 april 11:00 - Nina
-#### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
-
-## 3 april 11:00 - Rodney
+## 3 april 15:00
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?  
+Na de call vandaag met Janno van Project Tech, zijn we zelf nog een call begonnen. We hebben hier nog even overlegd hoe het allemaal gaat en welke stappen er gedaan moeten worden.  
 
+Het concept - afspraken:  
+- Ralf gaat het registratie formulier proberen te fixen, dat alle data naar de database gestuurd wordt.
+- Nina gaat de errors afhandelen om de data te pushen naar de database.
+- Rodney gaat in de wiki aan de slag en gaat helpen waar nodig.
+
+Het samenwerken - afspraken:
+- Vaak committen
+- Code reviews bij elkaar doen
+- Pull requests doen
+- Na de code review en goedgekeurd, mergen naar ```master``` branch
 ___
 # Week 8
 ## 6 april 11:00 - Ralf
