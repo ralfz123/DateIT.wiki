@@ -38,4 +38,4 @@ Deze requirement list is opgesteld vanuit de MoSCoW methode.
 <-- Nina -->
 
 ## Sitemap
-<-- Nina -->
+![Sitemap](https://github.com/ralfz123/dating-app-feature/blob/Nina/Doc/Notitie%2018%20feb.%202020.png)
