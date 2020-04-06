@@ -44,7 +44,16 @@ Het samenwerken - afspraken:
 - Na de code review en goedgekeurd, mergen naar ```master``` branch
 ___
 # Week 8
-## 6 april 11:00 - Ralf
+## 6 april 13:00
+#### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+Zo...het individuele Back-end gedeelte is afgerond. We hebben nu meer tijd om aan het teamproject te zitten. We hebben afspraken gemaakt om vandaag aan de slag te gaan met:  
+
+- Ralf gaat het registratie formulier proberen te fixen, dat alle data naar de database gestuurd wordt.
+- Nina gaat de errors afhandelen om de data te pushen naar de database en Rodney helpt hierbij.
+
+Vanmiddag om 16:30 hebben we nog een call om te bespreken hoe het gegaan is en of iemand ergens tegen aan is gelopen.
+
+## 6 april 16:30
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
 ## 7 april 11:00 - Nina
