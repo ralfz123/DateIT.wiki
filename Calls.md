@@ -54,10 +54,19 @@ Zo...het individuele Back-end gedeelte is afgerond. We hebben nu meer tijd om aa
 Vanmiddag om 16:30 hebben we nog een call om te bespreken hoe het gegaan is en of iemand ergens tegen aan is gelopen.
 
 ## 6 april 16:30
-We hebben besproken of alles taken van vandaag zijn gelukt. We hebben Nina haar branch gemerged met de master branche en samen gekeken of alle routs nu werken. Je komt nu na het registeren e
+#### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+We hebben besproken of alle taken van vandaag zijn gelukt. We hebben Nina haar branch gemerged met de master branche en samen gekeken of alle routs nu werken. Je komt nu na het registeren gelijk op de browse pagina van geregistreerde gebruikers. Alleen kan je nog niet doorklikken. Hier wordt morgen verder aan gewerkt.
 
 ## 7 april 11:00 - Nina
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+We hebben vandaag afgesproken om aan de slag te gaan met:
+- Ralf verder met registeren/ foto's uploaden.
+- Rodney gaat verder met de topic en help waar nodig is. 
+- Nina gaat verder met het doorklikken van profielen. 
+
+Verder moet er nog een functie worden geschreven, dat als je bent ingelogd je niet je eigen profiel te zien krijgt. 
+
+Vanmiddag om 15:30 hebben we nog een call om te bespreken hoe het gegaan is en of iemand ergens tegen aan is gelopen.
 
 ## 8 april 13:00 - Rodney
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
