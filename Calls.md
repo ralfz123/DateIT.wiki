@@ -54,7 +54,7 @@ Zo...het individuele Back-end gedeelte is afgerond. We hebben nu meer tijd om aa
 Vanmiddag om 16:30 hebben we nog een call om te bespreken hoe het gegaan is en of iemand ergens tegen aan is gelopen.
 
 ## 6 april 16:30
-#### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+We hebben besproken of alles taken van vandaag zijn gelukt. We hebben Nina haar branch gemerged met de master branche en samen gekeken of alle routs nu werken. Je komt nu na het registeren e
 
 ## 7 april 11:00 - Nina
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
