@@ -68,8 +68,15 @@ Verder moet er nog een functie worden geschreven, dat als je bent ingelogd je ni
 
 Vanmiddag om 15:30 hebben we nog een call om te bespreken hoe het gegaan is en of iemand ergens tegen aan is gelopen.
 
-## 8 april 13:00 - Rodney
+## 9 april 13:00 - Rodney
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+We hebben de hele werkwijze omgegooid. We gaan nu werken met master,staging en development branches. Onder de development branch gaan wij per feature/functie een branch aanmaken, zodat we die daarna kunnen mergen met development na een review. We hebben issues aangemaakt en gekoppeld aan projects en assigned aan teamleden, zodat iedereen weet wat hij moet doen.
+
+Ralf gaat zich bezig houden met profielregistratie en uploaden van profielfoto's.
+Nina gaat beginnen aan de like/dislike functie en *optioneel aan matchfunctie
+Rodney gaat beginnen aan het filteren van gebruikers en daarna *optioneel aan matchfunctie.
+
+Rond 15:00 doen wij opnieuw een call om te bespreken hoe het ging en wat de voortgang is.
 
 ___
 # Week 9 - Her - Ralf
