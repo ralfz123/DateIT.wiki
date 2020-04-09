@@ -68,24 +68,41 @@ Verder moet er nog een functie worden geschreven, dat als je bent ingelogd je ni
 
 Vanmiddag om 15:30 hebben we nog een call om te bespreken hoe het gegaan is en of iemand ergens tegen aan is gelopen.
 
-## 9 april 13:00 - Rodney
+## 9 april 13:00
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
-We hebben de hele werkwijze omgegooid. We gaan nu werken met master,staging en development branches. Onder de development branch gaan wij per feature/functie een branch aanmaken, zodat we die daarna kunnen mergen met development na een review. We hebben issues aangemaakt en gekoppeld aan projects en assigned aan teamleden, zodat iedereen weet wat hij moet doen.
+We hebben de hele werkwijze omgegooid. We gaan nu werken met master, staging en development branches. Onder de development branch gaan wij per feature/functie een branch aanmaken, zodat we die daarna kunnen mergen met development na een review. We hebben issues aangemaakt en gekoppeld aan projects en assigned aan teamleden, zodat iedereen weet wat hij moet doen.
 
-Ralf gaat zich bezig houden met profielregistratie en uploaden van profielfoto's. Ralf heeft de GitHub branche protecting gemaakt zodat er bij een Pull Request eerst code Review gedaan moet worden en dan pas gemerged kan worden naar de Development branch. Directe merging naar Development, Staging en Master branch kan niet.
+Ralf gaat zich bezig houden met profielregistratie en uploaden van profielfoto's. 
 Nina gaat beginnen aan de like/dislike functie en *optioneel aan matchfunctie
 Rodney gaat beginnen aan het filteren van gebruikers en daarna *optioneel aan matchfunctie.
 
+Ralf heeft de GitHub branche protecting gemaakt zodat er bij een Pull Request eerst code Review gedaan moet worden en dan pas gemerged kan worden naar de ```development``` branch. Directe merging naar ```development```, ```staging``` en ```master``` branch kan niet.
+
 Rond 15:00 doen wij opnieuw een call om te bespreken hoe het ging en wat de voortgang is.
 
-## 9 april 15:00 - Ralf
+## 9 april 15:00
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
-We hebben een aantal functies opgelost en we hebben aan elkaar uitgelegd hoe het zit met de Pull Requests naar de Development branch en het reviewen ervan en daarna mergen naar de Development branch. 
+We hebben een aantal functies opgelost en we hebben aan elkaar uitgelegd hoe het zit met de Pull Requests naar de ```development``` branch en het reviewen ervan en daarna mergen naar de ```development``` branch. Er is vandaag een hoop gedaan en we zijn erg vooruit gegaan. Er is nu tijd voor ontspanning, maar sommige teamleden gaan ook nog door. De volgende dag zal er als eerst dus een ``git pull``` moeten worden gedaan om de laatste update te hebben van de app. De volgende call is morgen om 12:00 uur. 
 
 ## 10 april 12:00 - Nina
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
 ___
-# Week 9 - Her - Ralf
-## 26 maart 11:00
+# Week 9 - Beoordeling
+## 11 april 12:00 - Rodney
+#### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+
+## 12 april 12:00 - Ralf
+#### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+
+## 13 april 12:00 - Nina
+#### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+
+## 14 april 12:00 - INLEVEREN VIDEO
+#### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+
+## 15 april 12:00 - Dingen doornemen als team - Rodney
+#### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+
+## 16 april 12:00 - DAG VAN MONDELING
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
