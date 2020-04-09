@@ -17,7 +17,7 @@
 - [Topics](https://github.com/ralfz123/dating-app-feature/wiki/Topics#week-8---beoordeling)
 - [Werkzaamheden](https://github.com/ralfz123/dating-app-feature/wiki/Werkzaamheden#week-8)
 
-### Week 9 - HER
+### Week 9 - Beoordeling
 - [Calls](https://github.com/ralfz123/dating-app-feature/wiki/Calls#week-9)
 - [Werkzaamheden](https://github.com/ralfz123/dating-app-feature/wiki/Werkzaamheden#week-9)
 
