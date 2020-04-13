@@ -13,6 +13,9 @@ De doelen/to-do's houden wij bij in [onze Trello](https://trello.com/b/GOqMh5PI/
 [Hier](https://github.com/ralfz123/dating-app-feature/projects/3) is onze 2e 'Trello', dit is Projects vanuit GitHub. Dit houden wij bij voor review doeleinden.
 
 ## Planning calls
-Hieronder staat de planning wanneer wij de calls gaan voeren. Er is een tweede planning bij gegooid, want de beoordelingen zijn een week opgeschoven.
-<img src="https://raw.githubusercontent.com/ralfz123/dating-app-feature/development/Doc/planning_projecttech.jpg" width="800" />
+Hieronder staat de planning wanneer wij de calls gaan voeren. Er is een tweede planning bij gegooid, want de beoordelingen zijn een week opgeschoven.  
+### V1  
+<img src="https://raw.githubusercontent.com/ralfz123/dating-app-feature/development/Doc/planning_projecttech.jpg" width="500" />
+
+### V2  
 <img src="" width="800" />
