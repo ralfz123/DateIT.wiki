@@ -34,8 +34,15 @@ MD5 en SHA-1 zijn kwetsbaar, dus het is verstandig om SHA-2 te gebruiken.
 De reden dat ik dit wil implementeren is omdat ik het een zeer interessant onderwerp vind en tegelijkertijd ook zeer urgent. Op het moment dat je je aanmeldt bij een website en persoonlijke gegevens aan hun geeft, vertrouw jij de organisatie achter de website erop dat ze er netjes mee omgaan. Het gaat hier om een vertrouwelijk gevoel. Daarom vind ik het ook essentieel om dit onderwerp te implementeren in onze app, omdat het gewoon noodzakelijk is om wachtwoorden te 'beveiligen'.
 
 ### Hoe wil ik dit implementeren?
-SHA-2?
-Ik ga eerst de package ```bcrypt``` installeren van NPM. Hiermee kun je de hash van elk veld genereren. Dan zal ik deze library toepassen op elke ```input type="password"``` zodat ze allemaal gehashed worden in combinatie met salt.
+1. Ik ga eerst de package ```bcrypt``` installeren van NPM. Hiermee kun je de hash van elk veld genereren. Dan zal ik deze library toepassen op elke ```input type="password"``` zodat ze allemaal gehashed worden in combinatie met salt.  
+```
+npm i bcrypt
+```
+2. bcrypt package requiren.  
+```
+bcrypt = require('bcrypt');
+```
+3. 
 
 ### Resources  
 - Hashing Passwords: One-Way Road to Security. (2019, 30 september). Geraadpleegd van https://auth0.com/blog/hashing-passwords-one-way-road-to-security/
