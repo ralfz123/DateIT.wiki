@@ -92,12 +92,11 @@ ___
 ## 13 april 12:00 - Rodney
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 We zijn vandaag flink bezig geweest met de app. We zijn heel ver gekomen. De doelen die vandaag behaald zijn, zijn:  
-✅ Registratieformulier multi step fixen - Rodney
-✅ Foto uploaden naar database
-✅
-✅
-✅
-✅
+✅ Registratieformulier multi step fixen - Rodney  
+✅ Foto uploaden naar database  
+✅  
+✅  
+
 
 ## 14 april 12:00 - Ralf
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
