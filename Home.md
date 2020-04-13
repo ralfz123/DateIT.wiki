@@ -18,4 +18,4 @@ Hieronder staat de planning wanneer wij de calls gaan voeren. Er is een tweede p
 <img src="https://raw.githubusercontent.com/ralfz123/dating-app-feature/development/Doc/planning_projecttech.jpg" width="500" />
 
 ### V2  
-<img src="" width="800" />
+<img src="https://raw.githubusercontent.com/ralfz123/dating-app-feature/development/Doc/planningweek8.9_projecttech.jpg" width="800" />
