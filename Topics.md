@@ -128,6 +128,7 @@ Een Web Application Deployment is het online zetten van je applicatie. Er zijn v
 Wanneer je je applicatie klaar hebt en deze online wilt zetten om aan de wereld te laten zien. Tijdens het maken van de applicatie gebruik je Localhost en vervolgens de port. Door te deployen krijg je een URL, die door iedereen is te bezichtigen.
 
 **1.Glitch**
+
 Voordelen: 
 -	Het is gelinkt aan Github 
 -	gratis
@@ -138,6 +139,7 @@ Voordelen:
 -	Als je iets aanpast locaal, of op github alles is in sync
 ![Glitch Tekening](https://github.com/ralfz123/dating-app-feature/blob/Like/Dislike/Doc/GLITCH.jpg)
 **2.Heroku**
+
 Voordelen:
 -	Heeft een eigen CLI
 -	Gratis 
@@ -149,6 +151,7 @@ Nadelen:
 -	Github en Heroku praten niet met elkaar
 ![Heroku Tekening](https://github.com/ralfz123/dating-app-feature/blob/Like/Dislike/Doc/Heroku.jpg)
 **3.AWS**
+
 Voordelen AWS:
 -	Makkelijk te gebruiken (ook met Git Hub)
 -	Lage kosten
@@ -157,6 +160,7 @@ Voordelen AWS:
 ### Hoe ga je het implementeren?
 
 We hebben er voor gekozen om verder te gaan met Heroku, omdat hiervan heel informatie online is te vinden en YouTube video tutorials. 
+Stappenplan om te implementeren:
 
 ### Resources:
 - Singh, N. (2020, 20 januari). 11 Best Hosting Platform for Node.js Application. Geraadpleegd op 13 april 2020, van Https://geekflare.com/nodejs-hosting-platform/
