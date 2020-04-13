@@ -6,10 +6,10 @@
 - [Style Guide](https://github.com/ralfz123/dating-app-feature/wiki/Style-Guide)
 - [Code style](https://github.com/ralfz123/dating-app-feature/wiki/Code-style)
 - [Werkzaamheden](https://github.com/ralfz123/dating-app-feature/wiki/Werkzaamheden#week-6)
+
 ### Week 7 
 - [Calls](https://github.com/ralfz123/dating-app-feature/wiki/Calls#week-7)
 - [Werkzaamheden](https://github.com/ralfz123/dating-app-feature/wiki/Werkzaamheden#week-7)
-
 
 ### Week 8
 - [Calls](https://github.com/ralfz123/dating-app-feature/wiki/Calls#week-8)
