@@ -150,13 +150,5 @@ Nadelen:
 
 **3.AWS**
 
-### Hoe ga je het implementeren?
-### Resources:
-- 
-- 
-- 
-## Week 7
-### Implementeren van topics
 
-## Week 8 - Beoordeling
 
