@@ -118,8 +118,43 @@ Het is het beste om helmet vroeg in de stack met middelware te gebruiken, zodat 
 -	Security Best Practices for Express in Production. (z.d.). Geraadpleegd op 25 maart 2020, van https://expressjs.com/en/advanced/best-practice-security.html#use-helmet
 -	Smith, S. (2014, 21 september). Protect Your Node App’s Noggin With Helmet - Scott Smith. Geraadpleegd op 25 maart 2020, van http://scottksmith.com/blog/2014/09/21/protect-your-node-apps-noggin-with-helmet/
 
+_Na een call met Danny toch gekozen voor een andere topic: Deployen. We willen natuurlijk uiteindelijk wel dat onze applicatie ook online komt te staan._
 
+## Deployment - Nina
+### Wat is deployment?
+Een Web Application Deployment is het online zetten van je applicatie. Er zijn verschillende hosting servers om je Node JS online te zetten. Ik heb de volgende 3 onderzocht: Glitch, Heroku en AWS. 
 
+### Waarom zou je het gebruiken?
+Wanneer je je applicatie klaar hebt en deze online wilt zetten om aan de wereld te laten zien. Tijdens het maken van de applicatie gebruik je Localhost en vervolgens de port. Door te deployen krijg je een URL, die door iedereen is te bezichtigen.
+
+**1.Glitch**
+Voordelen: 
+-	Het is gelinkt aan Github 
+-	gratis
+-	Je kan je applicatie makkelijk deployen door “Clone from Git Hub”
+-	Glitch bevat een eigen code editor 
+-	Glitch hoef je niet eerst te instaleren 
+-	Vriendelijke interface
+-	Als je iets aanpast locaal, of op github alles is in sync
+
+**2.Heroku**
+Voordelen:
+-	Heeft een eigen CLI
+-	Gratis 
+-	Geen .env file nodig (Heroku config)
+-	Heel veel online tutorials
+-	Bevat veel gratis pluggins
+-	Bevat naast Node. Js nog heel veel andere talen
+Nadelen:
+-	Github en Heroku praten niet met elkaar
+
+**3.AWS**
+
+### Hoe ga je het implementeren?
+### Resources:
+- 
+- 
+- 
 ## Week 7
 ### Implementeren van topics
 
