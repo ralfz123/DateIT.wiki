@@ -19,7 +19,7 @@ Maar laat ik aan het begin beginnen. Stel, je bent een nieuwe gebruiker op een w
 Hieronder zie je een overzichtelijke weergave wat zo'n Hashing Algoritme doet:  
 <img src="https://cdn.auth0.com/blog/hashing-one-way-road-to-security/hash-flow.png" width="400" />
 
-Maar...hoe doe je dit? Nou door het principe [Hashing passwords](https://github.com/ralfz123/dating-app-feature/wiki/Week-6#wat-is-hashing-passwords) toe te passen. Dat gaat als volgt in zijn werk. De gebruiker voert client-side zijn wachtwoord op de website in en slaat zijn gegevens op. De server ontvangt dit wachtwoord server-side (plain text) en haalt dit wachtwoord door de _Hash function_ heen. De Hash function zorgt ervoor dat het wachtwoord vervormd wordt tot data dat eigenlijk niet te achterhalen valt voor anderen. Dit vervormde (hashed) wachtwoord wordt opgeslagen in het account van de user in de database.
+Maar...hoe doe je dit? Nou door het principe Hashing passwords toe te passen. Dat gaat als volgt in zijn werk. De gebruiker voert client-side zijn wachtwoord op de website in en slaat zijn gegevens op. De server ontvangt dit wachtwoord server-side (plain text) en haalt dit wachtwoord door de _Hash function_ heen. De Hash function zorgt ervoor dat het wachtwoord vervormd wordt tot data dat eigenlijk niet te achterhalen valt voor anderen. Dit vervormde (hashed) wachtwoord wordt opgeslagen in het account van de user in de database.
 
 Soorten hashing algoritmes zijn:
 - MD5  
