@@ -17,7 +17,4 @@
 
 ### Week 9 - Beoordeling
 - [Calls](https://github.com/ralfz123/dating-app-feature/wiki/Calls#week-9---beoordeling)
-- [Werkzaamheden](https://github.com/ralfz123/dating-app-feature/wiki/Werkzaamheden#week-9)
-
-
-
+- [Werkzaamheden](https://github.com/ralfz123/dating-app-feature/wiki/Werkzaamheden#week-9---beoordeling)
