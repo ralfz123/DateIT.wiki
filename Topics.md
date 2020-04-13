@@ -146,7 +146,7 @@ Voordelen:
 -	Geen .env file nodig (Heroku config)
 -	Heel veel online tutorials
 -	Bevat veel gratis plugins
--	Bevat naast Node. Js nog heel veel andere talen
+-	Bevat naast Node. Js nog heel veel andere talen  
 Nadelen:  
 -	Github en Heroku praten niet met elkaar
 ![Heroku Tekening](https://github.com/ralfz123/dating-app-feature/blob/Like/Dislike/Doc/Heroku.jpg)
