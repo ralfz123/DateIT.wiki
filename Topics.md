@@ -134,9 +134,9 @@ Voordelen:
 -	gratis
 -	Je kan je applicatie makkelijk deployen door “Clone from Git Hub”
 -	Glitch bevat een eigen code editor 
--	Glitch hoef je niet eerst te instaleren 
+-	Glitch hoef je niet eerst te installeren 
 -	Vriendelijke interface
--	Als je iets aanpast locaal, of op github alles is in sync
+-	Als je iets aanpast lokaal, of op github alles is in sync
 ![Glitch Tekening](https://github.com/ralfz123/dating-app-feature/blob/Like/Dislike/Doc/GLITCH.jpg)
 **2.Heroku**
 
@@ -145,9 +145,9 @@ Voordelen:
 -	Gratis 
 -	Geen .env file nodig (Heroku config)
 -	Heel veel online tutorials
--	Bevat veel gratis pluggins
+-	Bevat veel gratis plugins
 -	Bevat naast Node. Js nog heel veel andere talen
-Nadelen:
+Nadelen:  
 -	Github en Heroku praten niet met elkaar
 ![Heroku Tekening](https://github.com/ralfz123/dating-app-feature/blob/Like/Dislike/Doc/Heroku.jpg)
 **3.AWS**
