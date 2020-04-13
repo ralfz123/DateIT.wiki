@@ -93,12 +93,20 @@ ___
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 We zijn vandaag flink bezig geweest met de app. We zijn heel ver gekomen. De doelen die vandaag behaald zijn, zijn:  
 ✅ Registratieformulier multi step fixen - Rodney  
-✅ Foto uploaden naar database  
-✅  
-✅  
+✅ Foto uploaden naar database - Rodney    
+✅ Like functie fixen - Nina  
+✅ Navigatie bar gemaakt - Rodney  
+✅ README gemaakt - Ralf  
+✅ Routes gemaakt mbt profiel pagina en readytostart pagina - Ralf  
 
+Ook moeten er nog een aantal dingen gefixt worden, namelijk:  
+❌ Een match verwijderen uit je matchlijst   
+❌ Het disliken van een user   
+❌ Hashen van passwords (is al voor een deel gelukt)  
+❌ Styleguide Nina toepassen op app (CSS)  
+❌ Deployen van de app    
 
-## 14 april 12:00 - Ralf
+## 14 april 12:00 - Rodney
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
 ## 15 april 12:00 - Dingen doornemen als team - Nina
