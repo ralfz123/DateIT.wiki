@@ -136,7 +136,7 @@ Voordelen:
 -	Glitch hoef je niet eerst te instaleren 
 -	Vriendelijke interface
 -	Als je iets aanpast locaal, of op github alles is in sync
-
+![Glitch Tekening](https://github.com/ralfz123/dating-app-feature/blob/Like/Dislike/Doc/GLITCH.jpg)
 **2.Heroku**
 Voordelen:
 -	Heeft een eigen CLI
@@ -147,8 +147,22 @@ Voordelen:
 -	Bevat naast Node. Js nog heel veel andere talen
 Nadelen:
 -	Github en Heroku praten niet met elkaar
-
+![Heroku Tekening](https://github.com/ralfz123/dating-app-feature/blob/Like/Dislike/Doc/Heroku.jpg)
 **3.AWS**
+Voordelen AWS:
+-	Makkelijk te gebruiken (ook met Git Hub)
+-	Lage kosten
+-	Eigen AWS CLI
+
+### Hoe ga je het implementeren?
+
+We hebben er voor gekozen om verder te gaan met Heroku, omdat hiervan heel informatie online is te vinden en YouTube video tutorials. 
+
+### Resources:
+- Singh, N. (2020, 20 januari). 11 Best Hosting Platform for Node.js Application. Geraadpleegd op 13 april 2020, van Https://geekflare.com/nodejs-hosting-platform/
+- Team, D. (2018, 15 september). AWS Advantages & Disadvantages | Advantages of Cloud Computing. Geraadpleegd op 13 april 2020, van https://data-flair.training/blogs/aws-advantages/
+- Jonny Kalambay. (2018, 21 juli). Deploy your first App with Heroku and Node.js. Geraadpleegd op 13 april 2020, van https://www.youtube.com/watch?v=MxfxiR8TVNU
+The Coding Train. (2019, 28 juni). 3.5 Web Application Deployment (Glitch and Heroku) - Working with Data and APIs in JavaScript. Geraadpleegd op 13 april 2020, van https://www.youtube.com/watch?v=Rz886HkV1j4&list=PLRqwX-V7Uu6YxDKpFzf_2D84p0cyk4T7X&index=20
 
 
 
