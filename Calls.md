@@ -82,7 +82,7 @@ Rond 15:00 doen wij opnieuw een call om te bespreken hoe het ging en wat de voor
 
 ## 9 april 15:00
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
-We hebben een aantal functies opgelost en we hebben aan elkaar uitgelegd hoe het zit met de Pull Requests naar de ```development``` branch en het reviewen ervan en daarna mergen naar de ```development``` branch. Er is vandaag een hoop gedaan en we zijn erg vooruit gegaan. Er is nu tijd voor ontspanning, maar sommige teamleden gaan ook nog door. De volgende dag zal er als eerst dus een ``git pull``` moeten worden gedaan om de laatste update te hebben van de app. De volgende call is morgen om 12:00 uur. 
+We hebben een aantal functies opgelost en we hebben aan elkaar uitgelegd hoe het zit met de Pull Requests naar de ```development``` branch en het reviewen ervan en daarna mergen naar de ```development``` branch. Er is vandaag een hoop gedaan en we zijn erg vooruit gegaan. Er is nu tijd voor ontspanning, maar sommige teamleden gaan ook nog door. De volgende dag zal er als eerst dus een ```git pull``` moeten worden gedaan om de laatste update te hebben van de app. De volgende call is morgen om 12:00 uur. 
 
 ## 10 april 12:00 - Nina
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
