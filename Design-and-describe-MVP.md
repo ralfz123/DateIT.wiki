@@ -2,7 +2,6 @@
 
 1. Wanneer ik op zoek ben naar een serieuze relatie met iemand, wil ik een account hebben, zodat ik kan zien welke gebruikers er allemaal zijn.  
   
-
 2. Wanneer ik ben ingelogd in de datingapp, wil ik andere gebruikers kunnen liken, zodat er (misschien) uiteindelijk een match komt.
 
 3. Waneer ik een account heb, wil ik mijn persoonsgegevens aanpassen, zodat ik dan recente content heb.  
