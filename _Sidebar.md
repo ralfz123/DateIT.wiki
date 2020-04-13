@@ -4,9 +4,8 @@
 - [Topics](https://github.com/ralfz123/dating-app-feature/wiki/Topics) 
 - [Design and describe MVP](https://github.com/ralfz123/dating-app-feature/wiki/Design-and-describe-MVP)
 - [Code style](https://github.com/ralfz123/dating-app-feature/wiki/Code-style)
-- [Code mergen] 
 - [Werkzaamheden](https://github.com/ralfz123/dating-app-feature/wiki/Werkzaamheden#week-6)
-### Week 7 - 
+### Week 7 
 - [Calls](https://github.com/ralfz123/dating-app-feature/wiki/Calls#week-7)
 - [Topics](https://github.com/ralfz123/dating-app-feature/wiki/Topics#week-7)
 - [Werkzaamheden](https://github.com/ralfz123/dating-app-feature/wiki/Werkzaamheden#week-7)
