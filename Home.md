@@ -14,5 +14,5 @@ De doelen/to-do's houden wij bij in [onze Trello](https://trello.com/b/GOqMh5PI/
 
 ## Planning calls
 Hieronder staat de planning wanneer wij de calls gaan voeren. Er is een tweede planning bij gegooid, want de beoordelingen zijn een week opgeschoven.
-<img src="https://github.com/ralfz123/dating-app-feature/blob/master/Doc/planning_projecttech.jpg" width="800" />
+<img src="https://raw.githubusercontent.com/ralfz123/dating-app-feature/development/Doc/planning_projecttech.jpg" width="800" />
 <img src="" width="800" />
