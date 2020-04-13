@@ -89,19 +89,20 @@ We hebben een aantal functies opgelost en we hebben aan elkaar uitgelegd hoe het
 
 ___
 # Week 9 - Beoordeling
-## 11 april 12:00 - Rodney
+## 13 april 12:00 - Rodney
+#### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+We zijn vandaag flink bezig geweest met de app. We zijn heel ver gekomen. De doelen die vandaag behaald zijn, zijn:  
+✅ Registratieformulier multi step fixen - Rodney
+✅ Foto uploaden naar database
+✅
+✅
+✅
+✅
+
+## 14 april 12:00 - Ralf
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
-## 12 april 12:00 - Ralf
-#### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
-
-## 13 april 12:00 - Nina
-#### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
-
-## 14 april 12:00 - INLEVEREN VIDEO
-#### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
-
-## 15 april 12:00 - Dingen doornemen als team - Rodney
+## 15 april 12:00 - Dingen doornemen als team - Nina
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
 
 ## 16 april 12:00 - DAG VAN MONDELING
