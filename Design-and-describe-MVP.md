@@ -35,7 +35,8 @@ Deze requirement list is opgesteld vanuit de MoSCoW methode.
 
 
 ## Wireflow 
-![Mobile wireframe](https://github.com/ralfz123/dating-app-feature/blob/Nina/Doc/mobile%20wireframe%203.00.png)
-
+![Mobile wireframe](https://github.com/ralfz123/dating-app-feature/blob/Like/Dislike/Doc/WIREFRAMES_Pagina_1.jpg)
+![Desktop Wireframe 1/2](https://github.com/ralfz123/dating-app-feature/blob/Like/Dislike/Doc/WIREFRAMES_Pagina_2.jpg)
+![Desktop Wireframe 2/2](https://github.com/ralfz123/dating-app-feature/blob/Like/Dislike/Doc/WIREFRAMES_Pagina_3.jpg)
 ## Sitemap
 ![Sitemap](https://github.com/ralfz123/dating-app-feature/blob/Nina/Doc/Notitie%2018%20feb.%202020.png)
