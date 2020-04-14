@@ -10,7 +10,8 @@ Vandaag wordt de feature van Nina gemerged met de feature van Rodney.
 # Week 7
 - Ralf heeft zijn multi form en daarbij horende client-side JavaScript toegevoegd aan het team project.  
 - Omdat bij Ralf zijn individuele repo Session al is gelukt, gaat Ralf even kijken omdat ook toe te voegen in de team repo
--En Nina moet de wireframes nog aanpassen en de buttons aanpassen en dat je door kan klikken naar de volgende gebruikers.  
+- En Nina moet de wireframes Desktop en Mobiel nog aanpassen. Er moeten pijlen worden toegevoegd die van scherm naar scherm gaan. En een extra pagina voor zowel dekstop en mobiel om bij het registreren meer gegevens in te kunnen vullen. (Profiel foto, bio, functie)
+In de like feauture zelf moeten de buttons nog aangepast worden zodat ze netjes naast elkaar staan. En dat ze werken, dus wanneer je klikt een volgende gebruiker te zien krijgt met een apart JavaScript bestandje. (swipen.js)
 - Iedereen kiest zijn/haar topic.  
 - Features samenvoegen --> tot probleem geleid. 
 - Ralf gaat client-side javascript toepassen om het registratieformulier op te splitsen in 2 stappen
