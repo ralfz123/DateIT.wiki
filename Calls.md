@@ -97,7 +97,7 @@ We zijn vandaag flink bezig geweest met de app. We zijn heel ver gekomen. De doe
 ✅ Like functie fixen - Nina  
 ✅ Navigatie bar gemaakt - Rodney  
 ✅ README gemaakt - Ralf  
-✅ Routes gemaakt mbt profiel pagina en readytostart pagina - Ralf 
+✅ Routes gemaakt mbt profiel pagina en readytostart pagina - Ralf  
 ✅ Wiki in orde gemaakt - Ralf 
 
 Ook moeten er nog een aantal dingen gefixt worden, namelijk:  
