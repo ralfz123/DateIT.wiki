@@ -120,7 +120,7 @@ Het is het beste om helmet vroeg in de stack met middelware te gebruiken, zodat 
 -	Security Best Practices for Express in Production. (z.d.). Geraadpleegd op 25 maart 2020, van https://expressjs.com/en/advanced/best-practice-security.html#use-helmet
 -	Smith, S. (2014, 21 september). Protect Your Node App’s Noggin With Helmet - Scott Smith. Geraadpleegd op 25 maart 2020, van http://scottksmith.com/blog/2014/09/21/protect-your-node-apps-noggin-with-helmet/
 
-_Na een call met Danny toch gekozen voor een andere topic: Deployen. We willen natuurlijk uiteindelijk wel dat onze applicatie ook online komt te staan._
+_Na een call met Danny toch gekozen voor een andere topic: Deployen. We willen natuurlijk uiteindelijk wel dat onze applicatie ook online komt te staan. Helmut dus niet toegepast._
 
 ## Deployment - Nina
 ### Wat is deployment?
@@ -164,6 +164,24 @@ Voordelen AWS:
 
 We hebben er voor gekozen om verder te gaan met Heroku, omdat hiervan heel informatie online is te vinden en YouTube video tutorials. 
 Stappenplan om te implementeren:
+Stap 1: Maak een account aan op: [https://signup.heroku.com](https://signup.heroku.com)
+Stap 2: Klik als ‘language’: Node js aan.
+Stap 3: Klik op de button Create a new app. En vul een app-name in.
+Stap 4: Vervolgens installeer je heroku locaal zodat je met de eigen CLI kan werken.
+Stap 5: In je terminal van je code editor schrijf je: 
+$ heroku login
+Stap 6: Omdat we al een repository hebben typ je:
+$ heroku git:remote -a datingapplicatie
+Stap 7: 
+$ git push heroku master
+Stap 8: 
+$ heroku git:remote -a datingapplicatie
+Stap 9: Vervolgens krijg je in de terminal de url terug.
+Stap 10: Het kan zijn dat je .env bestand niet mee is gestuurd naar Heroku. 
+Stap 11: Typ in je terminal:
+$ heroku config
+En vervolgens kan je bijvoorbeeld je API_KEY toevoegen met heroku config:  set API_KEY=en hier je key.
+
 
 ### Resources:
 - Singh, N. (2020, 20 januari). 11 Best Hosting Platform for Node.js Application. Geraadpleegd op 13 april 2020, van Https://geekflare.com/nodejs-hosting-platform/
