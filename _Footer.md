@@ -1,1 +1,1 @@
-DateIT | An dating app developed by [Rodney](https://github.com/RodneydeBoer), [Nina](https://github.com/NinaPajonk) and [Ralf](https://github.com/ralfz123)
+DateIT | A dating app developed by [Rodney](https://github.com/RodneydeBoer), [Nina](https://github.com/NinaPajonk) and [Ralf](https://github.com/ralfz123)
