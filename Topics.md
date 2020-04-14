@@ -163,23 +163,36 @@ Voordelen AWS:
 ### Hoe ga je het implementeren?
 
 We hebben er voor gekozen om verder te gaan met Heroku, omdat hiervan heel informatie online is te vinden en YouTube video tutorials. 
+
 Stappenplan om te implementeren:
-Stap 1: Maak een account aan op: [https://signup.heroku.com](https://signup.heroku.com)
-Stap 2: Klik als ‘language’: Node js aan.
-Stap 3: Klik op de button Create a new app. En vul een app-name in.
-Stap 4: Vervolgens installeer je heroku locaal zodat je met de eigen CLI kan werken.
-Stap 5: In je terminal van je code editor schrijf je: 
+
+1. Maak een account aan op: [https://signup.heroku.com](https://signup.heroku.com)
+2. Klik als ‘language’: Node js aan.
+3. Klik op de button Create a new app. En vul een app-name in.
+4. Vervolgens installeer je heroku locaal zodat je met de eigen CLI kan werken.
+5. In je terminal van je code editor schrijf je: 
+
 $ heroku login
-Stap 6: Omdat we al een repository hebben typ je:
+
+6. Omdat we al een repository hebben typ je:
+
 $ heroku git:remote -a datingapplicatie
-Stap 7: 
+
+7. 
 $ git push heroku master
-Stap 8: 
+
+8. 
 $ heroku git:remote -a datingapplicatie
-Stap 9: Vervolgens krijg je in de terminal de url terug.
-Stap 10: Het kan zijn dat je .env bestand niet mee is gestuurd naar Heroku. 
-Stap 11: Typ in je terminal:
+
+9. Vervolgens krijg je in de terminal de url terug.
+
+_optioneel_
+10. Het kan zijn dat je .env bestand niet mee is gestuurd naar Heroku. 
+
+11. Typ in je terminal:
+
 $ heroku config
+
 En vervolgens kan je bijvoorbeeld je API_KEY toevoegen met heroku config:  set API_KEY=en hier je key.
 
 
