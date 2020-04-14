@@ -10,7 +10,7 @@ Vandaag wordt de feature van Nina gemerged met de feature van Rodney.
 # Week 7
 - Ralf heeft zijn multi form en daarbij horende client-side JavaScript toegevoegd aan het team project.  
 - Omdat bij Ralf zijn individuele repo Session al is gelukt, gaat Ralf even kijken omdat ook toe te voegen in de team repo
-- En Nina moet de wireframes Desktop en Mobiel nog aanpassen. Er moeten pijlen worden toegevoegd die van scherm naar scherm gaan. En een extra pagina voor zowel dekstop en mobiel om bij het registreren meer gegevens in te kunnen vullen. (Profiel foto, bio, functie)
+- En Nina moet de wireframes Desktop en Mobiel nog aanpassen. Er moeten pijlen worden toegevoegd die van scherm naar scherm gaan. En een extra pagina voor zowel dekstop en mobiel om bij het registreren meer gegevens in te kunnen vullen. (Profiel foto, bio, functie)[wireflow](https://github.com/ralfz123/dating-app-feature/wiki/Design-and-describe-MVP#wireflow)
 In de like feauture zelf moeten de buttons nog aangepast worden zodat ze netjes naast elkaar staan. En dat ze werken, dus wanneer je klikt een volgende gebruiker te zien krijgt met een apart JavaScript bestandje. (swipen.js)
 - Iedereen kiest zijn/haar topic.  
 - Features samenvoegen --> tot probleem geleid. 
@@ -25,16 +25,16 @@ In de like feauture zelf moeten de buttons nog aangepast worden zodat ze netjes 
 
 # Week 8
 - Ieder teamlid (feature) had zijn eigen branche. Maar we hebben de branches ```development``` en ```staging``` toegevoegd inclusief Branch protecting rules, omdat dat het proces makkelijker maakt. De features hebben we bovendien ook opgesplitst in meerdere branches, waardoor het werken eraan veel makkelijker wordt. Eerst worden er Pull Requests ingediend bij de ```development``` branche. Er is dan een Review vereist van een van de andere teamleden. Hierna kan pas de Pull Request gemerged worden met de ```development``` branche. Als het concept af lijkt te zijn (```development``` branche), wordt de ```development``` branche gemerged naar de ```staging``` branche. Hier wordt de app getest en gecontroleerd op codestandaarden (ESlinting en es5/es6). Als de app hier goed functioneert en ready-to-use is, wordt de app gemerged naar de ```master``` branche. 
-- We hebben Nina haar branch gemerged met de ```master``` branche en samen gekeken of alle routes nu werken.
-- Nina gaat verder met het doorklikken van profielen.
+- We hebben Nina haar branch gemerged met de ```master``` branche en samen gekeken of alle routes nu werken.Vervolgens een nieuwe branche aangemaakt met de naam like/dislike. Zodat we alle stappen die we maken opdelen in wat kleinere deeltjes. [https://github.com/ralfz123/dating-app-feature/tree/Like/Dislike](branche like)
+- Nina gaat verder met het doorklikken van profielen. Er wordt nog niks gestuurd naar de Arrays like en dislike van de gebruikers. Hij console log wel alles in de terminal, dus moet de error fixxen waarom hij nog niks pushed in de array.
 - Er moet nog een functie worden geschreven, dat als je bent ingelogd je niet je eigen profiel te zien krijgt.
-- Nina gaat beginnen aan de like/dislike functie.
+- Nu de like functie werkt, moet je ook mensen kunnen disliken en weer kunnen verwijderen. Ook deze handeling moet weer gepushed worden in een array in de DB. hasNotLiked. 
 
 # Week 9 - Beoordeling
-- Deployen 
+- Topic Deployen. Omdat ik veranderd ben van topic moet ik eerst nog onderzoek doen naar het deployen zelf. En de voordelen per hosting server op een rijtje zetten om te kiezen welke het beste bij onze applicatie past. [Deployen](https://github.com/ralfz123/dating-app-feature/tree/Like/Dislike)
 - Registratieformulier multi step gefixt - Rodney  
 - Foto uploaden naar database - Rodney  
-- Like + Dislike functie fixen - Nina  
+- Dislike functie werkt nog niet. Hier moet ik nog even verder aan sleutelen, zodat het ook in de DB array terecht komt.  
 - Navigatie bar gemaakt - Rodney  
 - README gemaakt - Ralf  
 - Routes gemaakt mbt profiel pagina en readytostart pagina - Ralf  
