@@ -19,7 +19,7 @@ In de like feauture zelf moeten de buttons nog aangepast worden zodat ze netjes 
 - Nina gaat kijken naar het matchen en de profielpagina's + koppeling met een database (staat nu lokaal). Nu als je naar de overzichtspagina gaat van al je matches, staan alle gebruikers die in de database staan. De like en dislike knoppen zijn nog niet gelinkt met de database. Ook moeten de gegevens nog toegevoegd worden aan de database. We gebruiken de Mongo DB Atlas van Rodney. Het gaat hier om de gegevens zoals: Voornaam, achternaam, e-mail, foto, functie, bio, gender, leeftijd. En vervolgens een Array voor het liken en disliken.  
 - Rodney zal een kijkje nemen naar het afhandelen van errors aan de client-side, omdat nu alleen nog de errors in de server console staan.
 - Ralf gaat het registratie formulier proberen te fixen, dat alle data naar de database gestuurd wordt.
-- Nina gaat de errors afhandelen om de data te pushen naar de database.
+- Nina gaat de errors afhandelen om de data te pushen naar de database. De gegevens en arrays zijn aangemaakt in de db en de code is geschreven om iets te pushen naar die array toe. Ik heb er gekozen om i.p.v. _id te gebruiken te gaan voor het e-mailadres. Ik krijg nog verschillende errors die ga afhandelen zoals undefined etc. 
 - Rodney gaat in de wiki aan de slag en gaat helpen waar nodig.
 
 
