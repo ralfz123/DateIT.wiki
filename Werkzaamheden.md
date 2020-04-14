@@ -1,4 +1,3 @@
-Er wordt veel gedaan deze tijd. Hier staat opgesomd wat er per week gedaan wordt.
 # Week 6
 Dit was de eerste call van het team. Kennismaking zat er niet echt bij, omdat we elkaar al kenden. Tijdens deze call is vooral gesproken over wat de opdracht in houdt en hoe we het gaan aanpakken. Ralf is vervolgens bezig geweest om goede afspraken te maken over wanneer we de calls gaan doen en wat er dan besproken wordt (dat kun je [hier](https://github.com/ralfz123/dating-app-feature/wiki/Week-6#planning-calls)
  zien). We hebben de feature van Rodney gekozen als startpunt van ons concept, omdat hij het meest logische en nette code had. Ralf zorgt ervoor dat het geavanceerder wordt en Nina voegt haar feature liken & matchen toe.
