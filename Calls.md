@@ -109,6 +109,14 @@ Ook moeten er nog een aantal dingen gefixt worden, namelijk:
 
 ## 14 april 12:00 - Rodney
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
+We hebben samen de laatste aanpassingen gedaan aan de wiki. De teamleden hebben hun nieuwe topic bijgevoegd en de uitgevoerde werkzaamheden per week duidelijk omschreven. 
+We hebben afgesproken dat wij alle 3 een reflectie schrijven en dat dit + wiki vóór 12:00 (deadline project) af moet. Na 12:00 gaan wij nog even verder aan de code:
+
+- Nina gaat verder met de dislike-functie. Deze heeft wat kleine errors
+- Ralf gaat verder met het hashen van passwords. Deze is ook bijna klaar op wat errors na.
+- Rodney gaat beginnen aan de CSS, zodat de gehele APP eruit ziet zoals op de wireflows.
+
+Vandaag(of morgenochtend) zal ook de gehele app getest worden(door team) in de staging-branch en na goedkeuring gedeployed worden (door Nina).
 
 ## 15 april 12:00 - Dingen doornemen als team - Nina
 #### Wat is er besproken/vastgelegd? Welke beslissingen zijn er gemaakt?
