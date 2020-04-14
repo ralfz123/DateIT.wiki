@@ -52,7 +52,7 @@ bcrypt = require('bcrypt');
 - Vincent Lab. (2019). Hashing passwords in Node.js [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=0vazJyRps3U. 
 
 
-## Authenticate users with passport.js - Rodney
+## NIET TOEGEPAST - Authenticate users with passport.js - Rodney
 ### Wat is passport js?
 Passport maakt het authenticeren van gebruikers gemakkelijk door 480 verschillende opties (strategy’s) aan te bieden. Zelfs de authenticatiemogelijkheden van Facebook zijn te gebruiken.
 Passport houdt zich niet aan vooringestelde routes of database schema’s, dus het is voor de developer volledig naar wens in te stellen. Passport biedt ook opties voor als het authenticeren niet gelukt is, zoals een error-handler bijvoorbeeld. 
@@ -67,7 +67,27 @@ Ik wil het toepassen door op een 'post'  van het inlogformulier de  betreffende 
 - Passport js official. (z.d.). Geraadpleegd op 26 maart 2020, van http://www.passportjs.org/
 - Learn how to handle authentication with Node using Passport.js. Geraadpleegd op 26 maart 2020, van https://www.freecodecamp.org/news/learn-how-to-handle-authentication-with-node-using-passport-js-4a56ed18e81e/
 - Npm: passport. (2019, 9 december). Geraadpleegd op 26 maart 2020, van https://www.npmjs.com/package/passport
+## Handling exceptions with connect-flash - Rodney
 
+### Wat is connect-flash?
+Connect flash is een NPM package die ervoor zorgt dat je flashberichten door kunt geven aan de client-side. Flash is een speciaal gedeelte van de session vrijgelaten voor berichten. De berichten worden getoond aan de gebruiker en vervolgens weer verwijderd uit de sessie (geflashed) dus.Sessions zijn dus nodig om deze berichten te tonen. Flashberichten worden gebruikt in combinatie met een redirect of render.
+
+### Waarom zou je het gebruiken?
+Om de gebruiker zelf ook van feedback te voorzien. De errors en succes berichten staan momenteel alleen nog in de terminal van de server, dus de gebruiker weet niet wat er fout of goed gegaan is, omdat hij dit niet te zien krijgt. Hiervoor gebruik je flash. Je geeft de berichten door naar de client-side om ze ook aan de gebruiker te tonen.
+
+### Hoe ga ik het implementeren?
+Door connect-flash te installeren via de terminal en te requiren in de code. Vervolgens in de EJS-templates een functie te schrijven om de berichten om te zetten naar HTML. Daarna bij een error of succes een flashbericht mee te geven met een redirect. Het bericht wordt verwerkt in het EJS template van de redirect naar html. Het flashbericht wordt bijvoorbeeld een class meegegeven van error of succes, zodat dit met CSS verschillend gemaakt kan worden. Onderstaand is een voorbeeld van de code.
+
+`req.flash('succes', 'Hoi ' + req.session.user.voornaam);`
+
+`res.render('readytostart');`
+
+Er wordt een hier flashbericht meegegeven aan de render met een class: 'succes' + een bericht 'voornaam van ingelogde gebruiker'.
+
+### Resources
+Npm: connect-flash. (2013, 13 mei). Geraadpleegd op 14 april 2020, van https://www.npmjs.com/package/connect-flash
+
+Lesson 22. Adding sessions and flash messages · Get Programming with Node.js. (z.d.). Geraadpleegd op 14 april 2020, van https://livebook.manning.com/book/get-programming-with-node-js/chapter-22/14
 ## Use Helmet to set HTTP headers - Nina
 
 ### Wat is helmet?
