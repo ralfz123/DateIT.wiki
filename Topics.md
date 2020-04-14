@@ -156,7 +156,7 @@ Voordelen AWS:
 -	Makkelijk te gebruiken (ook met Git Hub)
 -	Lage kosten
 -	Eigen AWS CLI
--       Eerste 12 maanden gratis
+- Eerste 12 maanden gratis
 
 ### Hoe ga je het implementeren?
 
