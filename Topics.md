@@ -31,6 +31,14 @@ Soorten hashing algoritmes zijn:
 
 MD5 en SHA-1 zijn kwetsbaar, dus het is verstandig om SHA-2 te gebruiken.
 
+Er zijn een aantal packages die hashing passwords doen, namelijk:
+- [bcrypt](https://www.npmjs.com/package/bcrypt)
+- [password-hash](https://www.npmjs.com/package/password-hash)
+- [bookshelf-bcryptjs](https://www.npmjs.com/package/bookshelf-bcryptjs)
+- [argon](https://www.npmjs.com/package/argon2)
+
+Ik kies voor ```bcrypt```, omdat ik daar veel goede recensies over lees en omdat deze npm package het meest gebruikt wordt bij dit doeleinde. Bovendien wordt er ook veel uitgelegd over bcrypt op [YouTube](https://www.youtube.com/?gl=NL&hl=nl) en andere media. Na het zien van tutorials en lezen over bcrypt, merk ik ook dat bcrypt de meest toegankelijke package is.
+
 > So it **looks** like a random string, but it's not an random string. [Vincent Lab](https://www.youtube.com/watch?v=0vazJyRps3U)
 
 ### Waarom wil ik dit implementeren en hoe?
@@ -45,7 +53,27 @@ npm i bcrypt
 ```
 bcrypt = require('bcrypt');
 ```
-3. 
+3. bcrypt toepassen bij het aanmaken van een gebruiker. Hier vul je als client een wachtwoord in en de functie maakt van jouw wachtwoord een hashed wachtwoord en slaat die op bij de user in de database.  
+```
+    const hashedPassword = await bcrypt.hash(req.body.wachtwoord, saltRounds)
+
+    ...
+
+Gebruikers
+    .insertOne({
+            ...
+
+            wachtwoord: hashedPassword,
+
+            ...
+        })
+```
+
+4. Op het moment dat je inlogt, moet de app zien dat je ingevulde wachtwoord overeenkomt met de hashed wachtwoord. Dat doet deze regel code:  
+```
+bcrypt.compare(req.body.wachtwoord, user.wachtwoord)
+```  
+Deze regel code wordt met een promise of async/await verder uitgewerkt. 
 
 ### Resources  
 - Hashing Passwords: One-Way Road to Security. (2019, 30 september). Geraadpleegd van https://auth0.com/blog/hashing-passwords-one-way-road-to-security/
