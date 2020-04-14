@@ -170,29 +170,14 @@ Stappenplan om te implementeren:
 2. Klik als ‘language’: Node js aan.
 3. Klik op de button Create a new app. En vul een app-name in.
 4. Vervolgens installeer je heroku locaal zodat je met de eigen CLI kan werken.
-5. In je terminal van je code editor schrijf je: 
-
-$ heroku login
-
-6. Omdat we al een repository hebben typ je:
-
-$ heroku git:remote -a datingapplicatie
-
-7. 
-$ git push heroku master
-
-8. 
-$ heroku git:remote -a datingapplicatie
-
+5. In je terminal van je code editor schrijf je:  $ heroku login
+6. Omdat we al een repository hebben typ je: $ heroku git:remote -a datingapplicatie
+7. $ git push heroku master8. $ heroku git:remote -a datingapplicatie
 9. Vervolgens krijg je in de terminal de url terug.
 
 _optioneel_
 10. Het kan zijn dat je .env bestand niet mee is gestuurd naar Heroku. 
-
-11. Typ in je terminal:
-
-$ heroku config
-
+11. Typ in je terminal: $ heroku config
 En vervolgens kan je bijvoorbeeld je API_KEY toevoegen met heroku config:  set API_KEY=en hier je key.
 
 
