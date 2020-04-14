@@ -89,7 +89,7 @@ Er wordt een hier flashbericht meegegeven aan de render met een class: 'succes' 
 Npm: connect-flash. (2013, 13 mei). Geraadpleegd op 14 april 2020, van https://www.npmjs.com/package/connect-flash
 
 Lesson 22. Adding sessions and flash messages · Get Programming with Node.js. (z.d.). Geraadpleegd op 14 april 2020, van https://livebook.manning.com/book/get-programming-with-node-js/chapter-22/14
-## Use Helmet to set HTTP headers - Nina
+## NIET TOEGEPAST - Use Helmet to set HTTP headers - Nina
 
 ### Wat is helmet?
 Helmet is een verzameling van 12 kleine middleware-functies die HTTP-responsheaders instellen. HTTP-headers zorgen ervoor dat de client en de server aanvullende informatie doorgeven, zowel response als request. Door Helmet op de juiste manier om je app/website toe te passen, beschermt het tegen enkele bekende webkwetsbaarheden door HTTP-headers op de goede manier in te stellen.
