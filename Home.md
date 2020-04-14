@@ -8,12 +8,14 @@ Ieder teamlid heeft zijn eigen bijdrage in het concept.
 Samen zetten wij een goed beveiligd product neer, wat de gebruiker van onze doelgroep nodig zal hebben.
 
 # Samenwerking
-Ieder heeft zijn eigen talenten en kennis en zo vullen wij elkaar aan tijdens deze periode. Zoals eerder werd gezegd doen wij elke dag een of meer calls via [Zoom](https://zoom.us/). Daarin bespreken we de voortgang en of er iemand vastloopt. We zijn bereid elkaar te helpen, dus dan doen we dat via de call. Ook zetten we doelen voor die dag van wanneer iets af moet zijn.  
-De doelen/to-do's houden wij bij in [onze Trello](https://trello.com/b/GOqMh5PI/project-tech-team).  
-[Hier](https://github.com/ralfz123/dating-app-feature/projects/3) is onze 2e 'Trello', dit is Projects vanuit GitHub. Dit houden wij bij voor review doeleinden.
+## Calls
+Ieder heeft zijn eigen talenten en kennis en zo vullen wij elkaar aan tijdens deze periode. Zoals eerder werd gezegd, doen wij elke dag een of meer calls via [Zoom](https://zoom.us/). Daarin bespreken we de voortgang en of er iemand vastloopt. We zijn bereid elkaar te helpen, dus dan doen we dat via de call. Ook zetten we doelen voor die dag van wanneer iets af moet zijn. De calls worden [hier](https://github.com/ralfz123/dating-app-feature/wiki/Calls#week-6) beschreven, wat er tijdens de calls is afgesproken/gezegd. 
+
+## Projects
+De doelen/to-do's, reviews en done's houden wij bij in [Projects](https://github.com/ralfz123/dating-app-feature/projects/3). Wij vinden dit een hele fijne manier van werken, omdat de cards ook gelinkt kunnen worden aan Issues en Pull Requests. Bovendien is het een overzichtelijke weergave van hoe ons proces verloopt.  
 
 ## Planning calls
-Hieronder staat de planning wanneer wij de calls gaan voeren. Er is een tweede planning bij gegooid, want de beoordelingen zijn een week opgeschoven.  
+Hieronder staat de planning wanneer wij de calls gaan voeren. Er is een tweede planning bij gegooid, want de beoordelingen zijn een week opgeschoven.
 ### V1  
 <img src="https://raw.githubusercontent.com/ralfz123/dating-app-feature/Ralf/Doc/planning_projecttech.jpg" width="500" />
 
