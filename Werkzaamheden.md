@@ -24,7 +24,7 @@ Vandaag wordt de feature van Nina gemerged met de feature van Rodney.
 
 # Week 8
 - Ieder teamlid (feature) had zijn eigen branche. Maar we hebben de branches ```development``` en ```staging``` toegevoegd inclusief Branch protecting rules, omdat dat het proces makkelijker maakt. De features hebben we bovendien ook opgesplitst in meerdere branches, waardoor het werken eraan veel makkelijker wordt. Eerst worden er Pull Requests ingediend bij de ```development``` branche. Er is dan een Review vereist van een van de andere teamleden. Hierna kan pas de Pull Request gemerged worden met de ```development``` branche. Als het concept af lijkt te zijn (```development``` branche), wordt de ```development``` branche gemerged naar de ```staging``` branche. Hier wordt de app getest en gecontroleerd op codestandaarden (ESlinting en es5/es6). Als de app hier goed functioneert en ready-to-use is, wordt de app gemerged naar de ```master``` branche. 
-- We hebben Nina haar branch gemerged met de master branche en samen gekeken of alle routs nu werken.
+- We hebben Nina haar branch gemerged met de master branche en samen gekeken of alle routes nu werken.
 - Nina gaat verder met het doorklikken van profielen.
 - Er moet nog een functie worden geschreven, dat als je bent ingelogd je niet je eigen profiel te zien krijgt.
 - Nina gaat beginnen aan de like/dislike functie.
