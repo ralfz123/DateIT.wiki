@@ -12,7 +12,7 @@ Vandaag wordt de feature van Nina gemerged met de feature van Rodney.
 Het was de bedoeling om Progressive Disclosure toe te passen. Dat is gelukt door middel van het Multi Step Form bij het registreren van een account. Het gaat om 1 .ejs pagina, die uit 2 fieldsets bestaat. Door middel van client-side JavaScipt zorg ik ervoor dat de 2 fieldsets gescheiden worden weergegeven. Op het moment dat fieldset 1 ingevuld is, word je naar fieldset 2 geleid. Het lijkt alsof het nu uit 2 pagina's bestaat, maar dat is niet het geval. Door middel van Progressive Disclosure toe te passen, ziet de gebruiker alleen de nodige content. Dit zorgt voor vermindering van de cognitive workload en zal de UX verhogen.
 
 Ralf heeft ook het registratieformulier zo gefixt, dat alle ingevulde data naar de database gestuurd wordt. Hierdoor wordt er in de database een nieuwe user toegevoegd. Het object van de user ziet er als volgt uit:  
-<img src="https://github.com/ralfz123/prototype_datingapp/blob/master/docs/javascriptconcepts/callbackhell.jpeg?raw=true" width="800" />  
+<img src="https://github.com/ralfz123/dating-app-feature/blob/development/Doc/dbstructure.png" width="800" />  
 
 - En Nina moet de wireframes Desktop en Mobiel nog aanpassen. Er moeten pijlen worden toegevoegd die van scherm naar scherm gaan. En een extra pagina voor zowel dekstop en mobiel om bij het registreren meer gegevens in te kunnen vullen. (Profiel foto, bio, functie)[wireflow](https://github.com/ralfz123/dating-app-feature/wiki/Design-and-describe-MVP#wireflow)
 In de like feature zelf moeten de buttons nog aangepast worden zodat ze netjes naast elkaar staan. En dat ze werken, dus wanneer je klikt een volgende gebruiker te zien krijgt met een apart JavaScript bestandje. (swipen.js)
